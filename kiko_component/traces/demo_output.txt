@@ -1,0 +1,121 @@
+CHECKED REUSE: execution traces (handwritten P/H executors, no model calls)
+
+1. Clean input: the fast procedure passes its checks and is returned
+  No recovery is needed.
+  checker=weak, schedule=immediate, audited source row index=none
+    input r1: customer 'C1', amount '12.50' (decimal)
+    input r2: customer 'C2', amount '$1,234.50' (currency)
+    input r3: customer 'C1', amount '7.25' (decimal)
+  PUBLIC TRACE
+  op 01     try 0  run   stage 1 with P
+  op 02     try 0  check stage 1 [weak]  PASS    weak properties hold (not a proof of correctness)  [6 rows read]
+  op 03     try 0  run   stage 2 with P
+  op 04     try 0  check stage 2 [weak]  PASS    weak properties hold (not a proof of correctness)  [6 rows read]
+  op 05     try 0  run   stage 3 with P
+  op 06     try 0  check stage 3 [weak]  PASS    weak properties hold (not a proof of correctness)  [5 rows read]
+  decision      RETURNED: P passed every required check; a pass is not a correctness label
+  returned      {"totals": {"retail": 1975, "services": 123450}, "row_count": 3}
+  work          6 operations: 3 stage executions, 3 checks, 0 root restore(s); 17 rows read by the checks
+  OFFLINE CHECK CORRECT; the reference answer is {"totals": {"retail": 1975, "services": 123450}, "row_count": 3}
+
+2. Weak checks MISS an error
+  '(3.00)' means -300 cents. P returns +300. Structure, row ids and totals still look fine.
+  checker=weak, schedule=immediate, audited source row index=none
+    input r1: customer 'C1', amount '12.50' (decimal)
+    input r2: customer 'C2', amount '(3.00)' (accounting)
+  PUBLIC TRACE
+  op 01     try 0  run   stage 1 with P
+  op 02     try 0  check stage 1 [weak]  PASS    weak properties hold (not a proof of correctness)  [4 rows read]
+  op 03     try 0  run   stage 2 with P
+  op 04     try 0  check stage 2 [weak]  PASS    weak properties hold (not a proof of correctness)  [4 rows read]
+  op 05     try 0  run   stage 3 with P
+  op 06     try 0  check stage 3 [weak]  PASS    weak properties hold (not a proof of correctness)  [4 rows read]
+  decision      RETURNED: P passed every required check; a pass is not a correctness label
+  returned      {"totals": {"retail": 1250, "services": 300}, "row_count": 2}
+  work          6 operations: 3 stage executions, 3 checks, 0 root restore(s); 12 rows read by the checks
+  OFFLINE CHECK WRONG; the reference answer is {"totals": {"retail": 1250, "services": -300}, "row_count": 2}
+
+3. A source audit of the affected row DETECTS it: one restart
+  Same input. The spot check re-reads source row index 1 and sees the sign.
+  checker=spot, schedule=immediate, audited source row index=[1]
+    input r1: customer 'C1', amount '12.50' (decimal)
+    input r2: customer 'C2', amount '(3.00)' (accounting)
+  PUBLIC TRACE
+  op 01     try 0  run   stage 1 with P
+  op 02     try 0  check stage 1 [spot]  REJECT  source row 'r2': candidate has 300 cents, the source amount '(3.00)' is -300  [6 rows read]
+  op 03     try 0  RESTORE the original input, switch to H  (cause: check rejected)
+  op 04     try 1  run   stage 1 with H
+  op 05     try 1  check stage 1 [spot]  PASS    weak properties hold; source audit of row index [1] agrees (not a proof of correctness)  [6 rows read]
+  op 06     try 1  run   stage 2 with H
+  op 07     try 1  check stage 2 [spot]  PASS    weak properties hold; source audit of row index [1] agrees (not a proof of correctness)  [9 rows read]
+  op 08     try 1  run   stage 3 with H
+  op 09     try 1  check stage 3 [spot]  PASS    weak properties hold; source audit of row index [1] agrees (not a proof of correctness)  [10 rows read]
+  decision      RETURNED: H passed every required check; a pass is not a correctness label
+  returned      {"totals": {"retail": 1250, "services": -300}, "row_count": 2}
+  work          9 operations: 4 stage executions, 4 checks, 1 root restore(s); 31 rows read by the checks
+  OFFLINE CHECK CORRECT; the reference answer is {"totals": {"retail": 1250, "services": -300}, "row_count": 2}
+  NOTE          auditing row index 0 instead still misses it: status returned, restores 0, returned {"totals": {"retail": 1250, "services": 300}, "row_count": 2}
+
+4a. Detected error, checked IMMEDIATELY (the saved trace)
+  The supplied example. P drops two rows in the join; the stage-2 check rejects.
+  checker=weak, schedule=immediate, audited source row index=none
+    input r1: customer ' c1 ', amount '12.50' (decimal)
+    input r2: customer 'C1', amount '(3.00)' (accounting)
+    input r3: customer 'MISSING', amount '250' (cents)
+  PUBLIC TRACE
+  op 01     try 0  run   stage 1 with P
+  op 02     try 0  check stage 1 [weak]  PASS    weak properties hold (not a proof of correctness)  [6 rows read]
+  op 03     try 0  run   stage 2 with P
+  op 04     try 0  check stage 2 [weak]  REJECT  row count changed: received 3, candidate has 1  [4 rows read]
+  op 05     try 0  RESTORE the original input, switch to H  (cause: check rejected)
+  op 06     try 1  run   stage 1 with H
+  op 07     try 1  check stage 1 [weak]  PASS    weak properties hold (not a proof of correctness)  [6 rows read]
+  op 08     try 1  run   stage 2 with H
+  op 09     try 1  check stage 2 [weak]  PASS    weak properties hold (not a proof of correctness)  [6 rows read]
+  op 10     try 1  run   stage 3 with H
+  op 11     try 1  check stage 3 [weak]  PASS    weak properties hold (not a proof of correctness)  [5 rows read]
+  decision      RETURNED: H passed every required check; a pass is not a correctness label
+  returned      {"totals": {"Retail": 950, "UNMAPPED": 250}, "row_count": 3}
+  work          11 operations: 5 stage executions, 5 checks, 1 root restore(s); 27 rows read by the checks
+  OFFLINE CHECK CORRECT; the reference answer is {"totals": {"Retail": 950, "UNMAPPED": 250}, "row_count": 3}
+
+4b. The same checks DELAYED until after the workflow
+  Same input, same checker. The rejection arrives after stage 3 and names no stage.
+  checker=weak, schedule=delayed, audited source row index=none
+    input r1: customer ' c1 ', amount '12.50' (decimal)
+    input r2: customer 'C1', amount '(3.00)' (accounting)
+    input r3: customer 'MISSING', amount '250' (cents)
+  PUBLIC TRACE
+  op 01     try 0  run   stage 1 with P
+  op 02     try 0  run   stage 2 with P
+  op 03     try 0  run   stage 3 with P
+  op 04-06  try 0  check stage 1+2+3 [weak]  REJECT  at least one of the 3 saved stage checks rejected; the failing stage is not revealed  [12 rows read]
+  op 07     try 0  RESTORE the original input, switch to H  (cause: check rejected)
+  op 08     try 1  run   stage 1 with H
+  op 09     try 1  run   stage 2 with H
+  op 10     try 1  run   stage 3 with H
+  op 11-13  try 1  check stage 1+2+3 [weak]  PASS    all 3 saved stage checks passed (not a proof of correctness)  [17 rows read]
+  decision      RETURNED: H passed every required check; a pass is not a correctness label
+  returned      {"totals": {"Retail": 950, "UNMAPPED": 250}, "row_count": 3}
+  work          13 operations: 6 stage executions, 6 checks, 1 root restore(s); 29 rows read by the checks
+  OFFLINE CHECK CORRECT; the reference answer is {"totals": {"Retail": 950, "UNMAPPED": 250}, "row_count": 3}
+
+  DELAYED minus IMMEDIATE: +1 stage execution, +1 check, +2 operations, +2 rows read. Same decision: True. Same returned candidate: True.
+
+5. The recovery attempt is rejected too: ABSTAIN
+  Both handwritten procedures misread the European '12,50'. The audit of row index 0 rejects both.
+  checker=spot, schedule=immediate, audited source row index=[0]
+    input r1: customer 'C1', amount '12,50' (european)
+    input r2: customer 'C2', amount '3.00' (decimal)
+  PUBLIC TRACE
+  op 01     try 0  run   stage 1 with P
+  op 02     try 0  check stage 1 [spot]  REJECT  source row 'r1': candidate has 125000 cents, the source amount '12,50' is 1250  [6 rows read]
+  op 03     try 0  RESTORE the original input, switch to H  (cause: check rejected)
+  op 04     try 1  run   stage 1 with H
+  op 05     try 1  check stage 1 [spot]  REJECT  source row 'r1': candidate has 125000 cents, the source amount '12,50' is 1250  [6 rows read]
+  decision      ABSTAINED: H failed (check rejected) and no restart is available
+  returned      null
+  work          5 operations: 2 stage executions, 2 checks, 1 root restore(s); 12 rows read by the checks
+  OFFLINE CHECK NOTHING RETURNED; the reference answer is {"totals": {"retail": 1250, "services": 300}, "row_count": 2}
+
+Saved the trace of run 4a to traces/demo_trace.json

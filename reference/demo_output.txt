@@ -1,0 +1,167 @@
+
+1. Weak checks pass a corrupted amount
+Raw invoice input: [{"row_id": "r00", "customer_id": "C0", "amount": "(31.55)", "format": "accounting"}, {"row_id": "r01", "customer_id": "C1", "amount": "1367.60", "format": "decimal"}, {"row_id": "r02", "customer_id": "C2", "amount": "1930.35", "format": "decimal"}, {"row_id": "r03", "customer_id": "C3", "amount": "95.83", "format": "decimal"}, {"row_id": "r04", "customer_id": "C1", "amount": "415.22", "format": "decimal"}]
+PUBLIC EXECUTION (no reference labels supplied to the controller)
+{"event": "execute", "charged_operations": 1, "spent_operations": 1, "attempt": 0, "stage": 1, "implementation": "P"}
+{"event": "verify", "charged_operations": 1, "spent_operations": 2, "attempt": 0, "scope": [1], "checker": "weak", "passed": true}
+{"event": "execute", "charged_operations": 1, "spent_operations": 3, "attempt": 0, "stage": 2, "implementation": "P"}
+{"event": "verify", "charged_operations": 1, "spent_operations": 4, "attempt": 0, "scope": [2], "checker": "weak", "passed": true}
+{"event": "execute", "charged_operations": 1, "spent_operations": 5, "attempt": 0, "stage": 3, "implementation": "P"}
+{"event": "verify", "charged_operations": 1, "spent_operations": 6, "attempt": 0, "scope": [3], "checker": "weak", "passed": true}
+Status: returned Returned: {"totals": {"retail": 196190, "services": 187865}, "row_count": 5}
+OFFLINE EVALUATION AFTER EXECUTION
+{
+  "returned_correct": false,
+  "returned_wrong": true,
+  "reference_final": {
+    "totals": {
+      "retail": 189880,
+      "services": 187865
+    },
+    "row_count": 5
+  },
+  "local_and_prefix_labels": [
+    {
+      "attempt": 0,
+      "stage": 1,
+      "local_correct": false,
+      "prefix_correct": false
+    },
+    {
+      "attempt": 0,
+      "stage": 2,
+      "local_correct": true,
+      "prefix_correct": false
+    },
+    {
+      "attempt": 0,
+      "stage": 3,
+      "local_correct": true,
+      "prefix_correct": false
+    }
+  ]
+}
+
+2a. Immediate rejection, then root replay
+Raw invoice input: [{"row_id": "r00", "customer_id": "  c0 ", "amount": "86.41", "format": "decimal"}, {"row_id": "r01", "customer_id": "C1", "amount": "1125.30", "format": "decimal"}, {"row_id": "r02", "customer_id": "C2", "amount": "1266.00", "format": "decimal"}, {"row_id": "r03", "customer_id": "C3", "amount": "1516.43", "format": "decimal"}, {"row_id": "r04", "customer_id": "C1", "amount": "39.88", "format": "decimal"}, {"row_id": "r05", "customer_id": "C3", "amount": "1213.62", "format": "decimal"}, {"row_id": "r06", "customer_id": "C2", "amount": "2159.98", "format": "decimal"}, {"row_id": "r07", "customer_id": "C1", "amount": "1714.03", "format": "decimal"}]
+PUBLIC EXECUTION (no reference labels supplied to the controller)
+{"event": "execute", "charged_operations": 1, "spent_operations": 1, "attempt": 0, "stage": 1, "implementation": "P"}
+{"event": "verify", "charged_operations": 1, "spent_operations": 2, "attempt": 0, "scope": [1], "checker": "weak", "passed": true}
+{"event": "execute", "charged_operations": 1, "spent_operations": 3, "attempt": 0, "stage": 2, "implementation": "P"}
+{"event": "verify", "charged_operations": 1, "spent_operations": 4, "attempt": 0, "scope": [2], "checker": "weak", "passed": false}
+{"event": "restore_root", "charged_operations": 1, "spent_operations": 5, "attempt": 0}
+{"event": "execute", "charged_operations": 1, "spent_operations": 6, "attempt": 1, "stage": 1, "implementation": "H"}
+{"event": "verify", "charged_operations": 1, "spent_operations": 7, "attempt": 1, "scope": [1], "checker": "weak", "passed": true}
+{"event": "execute", "charged_operations": 1, "spent_operations": 8, "attempt": 1, "stage": 2, "implementation": "H"}
+{"event": "verify", "charged_operations": 1, "spent_operations": 9, "attempt": 1, "scope": [2], "checker": "weak", "passed": true}
+{"event": "execute", "charged_operations": 1, "spent_operations": 10, "attempt": 1, "stage": 3, "implementation": "H"}
+{"event": "verify", "charged_operations": 1, "spent_operations": 11, "attempt": 1, "scope": [3], "checker": "weak", "passed": true}
+Status: returned Returned: {"totals": {"retail": 351239, "services": 560926}, "row_count": 8}
+OFFLINE EVALUATION AFTER EXECUTION
+{
+  "returned_correct": true,
+  "returned_wrong": false,
+  "reference_final": {
+    "totals": {
+      "retail": 351239,
+      "services": 560926
+    },
+    "row_count": 8
+  },
+  "local_and_prefix_labels": [
+    {
+      "attempt": 0,
+      "stage": 1,
+      "local_correct": true,
+      "prefix_correct": true
+    },
+    {
+      "attempt": 0,
+      "stage": 2,
+      "local_correct": false,
+      "prefix_correct": false
+    },
+    {
+      "attempt": 1,
+      "stage": 1,
+      "local_correct": true,
+      "prefix_correct": true
+    },
+    {
+      "attempt": 1,
+      "stage": 2,
+      "local_correct": true,
+      "prefix_correct": true
+    },
+    {
+      "attempt": 1,
+      "stage": 3,
+      "local_correct": true,
+      "prefix_correct": true
+    }
+  ]
+}
+
+2b. Same checks delayed: one extra downstream stage before root replay
+Raw invoice input: [{"row_id": "r00", "customer_id": "  c0 ", "amount": "86.41", "format": "decimal"}, {"row_id": "r01", "customer_id": "C1", "amount": "1125.30", "format": "decimal"}, {"row_id": "r02", "customer_id": "C2", "amount": "1266.00", "format": "decimal"}, {"row_id": "r03", "customer_id": "C3", "amount": "1516.43", "format": "decimal"}, {"row_id": "r04", "customer_id": "C1", "amount": "39.88", "format": "decimal"}, {"row_id": "r05", "customer_id": "C3", "amount": "1213.62", "format": "decimal"}, {"row_id": "r06", "customer_id": "C2", "amount": "2159.98", "format": "decimal"}, {"row_id": "r07", "customer_id": "C1", "amount": "1714.03", "format": "decimal"}]
+PUBLIC EXECUTION (no reference labels supplied to the controller)
+{"event": "execute", "charged_operations": 1, "spent_operations": 1, "attempt": 0, "stage": 1, "implementation": "P"}
+{"event": "execute", "charged_operations": 1, "spent_operations": 2, "attempt": 0, "stage": 2, "implementation": "P"}
+{"event": "execute", "charged_operations": 1, "spent_operations": 3, "attempt": 0, "stage": 3, "implementation": "P"}
+{"event": "verify", "charged_operations": 3, "spent_operations": 6, "attempt": 0, "scope": [1, 2, 3], "checker": "weak", "passed": false}
+{"event": "restore_root", "charged_operations": 1, "spent_operations": 7, "attempt": 0}
+{"event": "execute", "charged_operations": 1, "spent_operations": 8, "attempt": 1, "stage": 1, "implementation": "H"}
+{"event": "execute", "charged_operations": 1, "spent_operations": 9, "attempt": 1, "stage": 2, "implementation": "H"}
+{"event": "execute", "charged_operations": 1, "spent_operations": 10, "attempt": 1, "stage": 3, "implementation": "H"}
+{"event": "verify", "charged_operations": 3, "spent_operations": 13, "attempt": 1, "scope": [1, 2, 3], "checker": "weak", "passed": true}
+Status: returned Returned: {"totals": {"retail": 351239, "services": 560926}, "row_count": 8}
+OFFLINE EVALUATION AFTER EXECUTION
+{
+  "returned_correct": true,
+  "returned_wrong": false,
+  "reference_final": {
+    "totals": {
+      "retail": 351239,
+      "services": 560926
+    },
+    "row_count": 8
+  },
+  "local_and_prefix_labels": [
+    {
+      "attempt": 0,
+      "stage": 1,
+      "local_correct": true,
+      "prefix_correct": true
+    },
+    {
+      "attempt": 0,
+      "stage": 2,
+      "local_correct": false,
+      "prefix_correct": false
+    },
+    {
+      "attempt": 0,
+      "stage": 3,
+      "local_correct": true,
+      "prefix_correct": false
+    },
+    {
+      "attempt": 1,
+      "stage": 1,
+      "local_correct": true,
+      "prefix_correct": true
+    },
+    {
+      "attempt": 1,
+      "stage": 2,
+      "local_correct": true,
+      "prefix_correct": true
+    },
+    {
+      "attempt": 1,
+      "stage": 3,
+      "local_correct": true,
+      "prefix_correct": true
+    }
+  ]
+}

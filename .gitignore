@@ -1,0 +1,17 @@
+# Coordination material between Kiko and Anik (instructions, brief, handoff notes)
+START_HERE.txt
+KIKO_CODEX_PROMPT.txt
+KIKO_PROJECT_BRIEF.pdf
+INTERFACE_PROPOSAL.txt
+PACK_CHECKS.json
+MANIFEST_SHA256.json
+kiko_component/HANDOFF.txt
+
+# Local editor / tool settings
+.claude/
+.vscode/
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc

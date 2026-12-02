@@ -1,0 +1,23 @@
+{
+  "regimes": [
+    "plain",
+    "currency",
+    "accounting_refund",
+    "integer_cents",
+    "padded_key",
+    "unmapped_key",
+    "case_sensitive_category",
+    "european"
+  ],
+  "calibration_per_regime": 8,
+  "test_per_regime": 32,
+  "calibration_seed": 20261101,
+  "test_seed": 20261201,
+  "max_operation_count": 13,
+  "max_root_replays": 1,
+  "cost_semantics": "one per stage execution, elementary check, and root restore; no monetary/latency inference",
+  "parameter_fitting": "none; fixed diagnostic implementations/checks/policies",
+  "source_sha256": "bb89fcf935b0a88cf73d41ef668ae6852bdd61c5216a599b5b1636ae9733e863",
+  "python": "3.12.16",
+  "freeze_semantics": "written before evaluating either split; no tuning/estimation"
+}
