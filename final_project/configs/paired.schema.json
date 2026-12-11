@@ -1,0 +1,743 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Paired diagnosis and recovery, normalized four-table collection",
+  "description": "Validate as an object of row arrays; rows on disk are JSON Lines. Only grades belongs to the evaluator.",
+  "$defs": {
+    "cost": {
+      "type": "object",
+      "required": [
+        "units",
+        "calls",
+        "mock_solver_runs",
+        "input_tokens",
+        "output_tokens",
+        "computed_usd",
+        "test_seconds",
+        "cpu_seconds",
+        "wall_seconds",
+        "restoration_seconds",
+        "solver_units",
+        "verification_units",
+        "restoration_units",
+        "repeated_units",
+        "provider_usage"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "units": {
+          "type": "number",
+          "minimum": 0
+        },
+        "calls": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "mock_solver_runs": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "input_tokens": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "output_tokens": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "computed_usd": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "test_seconds": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "cpu_seconds": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "wall_seconds": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "restoration_seconds": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "solver_units": {
+          "type": "number",
+          "minimum": 0
+        },
+        "verification_units": {
+          "type": "number",
+          "minimum": 0
+        },
+        "restoration_units": {
+          "type": "number",
+          "minimum": 0
+        },
+        "repeated_units": {
+          "type": "number",
+          "minimum": 0
+        },
+        "provider_usage": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "required": [
+            "provider",
+            "model",
+            "scope",
+            "source",
+            "counts"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "provider": {
+              "type": "string",
+              "minLength": 1
+            },
+            "model": {
+              "type": "string",
+              "minLength": 1
+            },
+            "scope": {
+              "type": "string",
+              "enum": [
+                "request",
+                "turn",
+                "aggregate"
+              ]
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "counts": {
+              "type": "object",
+              "required": [
+                "input_tokens",
+                "output_tokens",
+                "cache_read_tokens",
+                "cache_write_tokens"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "input_tokens": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0
+                },
+                "output_tokens": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0
+                },
+                "cache_read_tokens": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0
+                },
+                "cache_write_tokens": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "trials": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "synthetic",
+        "experiment_id",
+        "trial_id",
+        "task_id",
+        "repository_id",
+        "problem_family",
+        "repository_revision",
+        "seed",
+        "draw",
+        "initial_solver",
+        "initial_origin",
+        "root_state_hash",
+        "initial_state_hash",
+        "initial_candidate_id",
+        "initial_cost",
+        "budget",
+        "limits",
+        "public_observations",
+        "execution_status"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1.0"
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "experiment_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "trial_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "task_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "repository_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "problem_family": {
+          "type": "string",
+          "minLength": 1
+        },
+        "repository_revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "seed": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "draw": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "initial_solver": {
+          "type": "string",
+          "minLength": 1
+        },
+        "initial_origin": {
+          "type": "string",
+          "enum": [
+            "primary",
+            "fallback"
+          ]
+        },
+        "root_state_hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "initial_state_hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "initial_candidate_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "initial_cost": {
+          "$ref": "#/$defs/cost"
+        },
+        "budget": {
+          "type": "object",
+          "required": [
+            "units"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "units": {
+              "type": "number",
+              "minimum": 0
+            }
+          }
+        },
+        "limits": {
+          "type": "object",
+          "required": [
+            "initial",
+            "diagnostic",
+            "deliver",
+            "blind",
+            "guided",
+            "restart",
+            "abstain",
+            "larger_initial"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "initial": {
+              "type": "number",
+              "minimum": 0
+            },
+            "diagnostic": {
+              "type": "number",
+              "minimum": 0
+            },
+            "deliver": {
+              "type": "number",
+              "minimum": 0
+            },
+            "blind": {
+              "type": "number",
+              "minimum": 0
+            },
+            "guided": {
+              "type": "number",
+              "minimum": 0
+            },
+            "restart": {
+              "type": "number",
+              "minimum": 0
+            },
+            "abstain": {
+              "type": "number",
+              "minimum": 0
+            },
+            "larger_initial": {
+              "type": "number",
+              "minimum": 0
+            }
+          }
+        },
+        "public_observations": {
+          "type": "object",
+          "required": [
+            "workflow_test_passed",
+            "workflow_escalated",
+            "final_public_test_passed"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "workflow_test_passed": {
+              "type": "boolean"
+            },
+            "workflow_escalated": {
+              "type": "boolean"
+            },
+            "final_public_test_passed": {
+              "type": "boolean"
+            }
+          }
+        },
+        "execution_status": {
+          "const": "completed"
+        }
+      }
+    },
+    "diagnostics": {
+      "type": "object",
+      "required": [
+        "experiment_id",
+        "trial_id",
+        "initial_state_hash",
+        "diagnostic_type",
+        "diagnostic_output",
+        "execution_status",
+        "diagnostic_cost",
+        "reserved_units"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "experiment_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "trial_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "initial_state_hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "diagnostic_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "diagnostic_output": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "required": [
+            "executable_failure",
+            "category",
+            "violated_requirement",
+            "source_location",
+            "reproduction",
+            "suggested_scope"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "executable_failure": {
+              "type": "boolean"
+            },
+            "category": {
+              "type": "string",
+              "minLength": 1
+            },
+            "violated_requirement": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "source_location": {
+              "type": "string",
+              "minLength": 1
+            },
+            "reproduction": {
+              "type": "object",
+              "required": [
+                "operator",
+                "input",
+                "expected",
+                "observed"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "operator": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "input": {
+                  "type": [
+                    "integer",
+                    "string"
+                  ]
+                },
+                "expected": {
+                  "type": [
+                    "integer",
+                    "string"
+                  ]
+                },
+                "observed": {
+                  "type": [
+                    "integer",
+                    "string"
+                  ]
+                }
+              }
+            },
+            "suggested_scope": {
+              "type": "string",
+              "enum": [
+                "keep",
+                "repair",
+                "restart",
+                "abstain"
+              ]
+            }
+          }
+        },
+        "execution_status": {
+          "type": "string",
+          "enum": [
+            "completed",
+            "invalid_output",
+            "infrastructure_failure",
+            "timeout",
+            "budget_exhausted"
+          ]
+        },
+        "diagnostic_cost": {
+          "$ref": "#/$defs/cost"
+        },
+        "reserved_units": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "branches": {
+      "type": "object",
+      "required": [
+        "experiment_id",
+        "trial_id",
+        "action",
+        "initial_state_hash",
+        "start_state_hash",
+        "candidate_id",
+        "execution_status",
+        "reason",
+        "action_cost",
+        "reserved_units",
+        "repair_model",
+        "repair_seed",
+        "tool_permissions",
+        "diagnostic_supplied",
+        "fork_seconds",
+        "worker_receipt"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "experiment_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "trial_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "action": {
+          "type": "string",
+          "enum": [
+            "deliver",
+            "blind",
+            "guided",
+            "restart",
+            "abstain",
+            "larger_initial"
+          ]
+        },
+        "initial_state_hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "start_state_hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "candidate_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "execution_status": {
+          "type": "string",
+          "enum": [
+            "completed",
+            "abstained",
+            "invalid_output",
+            "infrastructure_failure",
+            "timeout",
+            "budget_exhausted"
+          ]
+        },
+        "reason": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "action_cost": {
+          "$ref": "#/$defs/cost"
+        },
+        "reserved_units": {
+          "type": "number",
+          "minimum": 0
+        },
+        "repair_model": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "repair_seed": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "tool_permissions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "diagnostic_supplied": {
+          "type": "boolean"
+        },
+        "fork_seconds": {
+          "type": "number",
+          "minimum": 0
+        },
+        "worker_receipt": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "required": [
+            "request_sha256",
+            "input_fields",
+            "empty_workdir",
+            "isolated_python",
+            "max_attempts",
+            "timeout_seconds",
+            "child_cpu_seconds"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "request_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "input_fields": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "empty_workdir": {
+              "type": "boolean"
+            },
+            "isolated_python": {
+              "type": "boolean"
+            },
+            "max_attempts": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "timeout_seconds": {
+              "type": "number",
+              "minimum": 0
+            },
+            "child_cpu_seconds": {
+              "type": "number",
+              "minimum": 0
+            }
+          }
+        }
+      }
+    },
+    "grades": {
+      "type": "object",
+      "required": [
+        "experiment_id",
+        "trial_id",
+        "action",
+        "candidate_id",
+        "correctness",
+        "evaluation_status",
+        "evaluator_version",
+        "evaluation_contract"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "experiment_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "trial_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "action": {
+          "type": "string",
+          "enum": [
+            "deliver",
+            "blind",
+            "guided",
+            "restart",
+            "abstain",
+            "larger_initial"
+          ]
+        },
+        "candidate_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "correctness": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "evaluation_status": {
+          "type": "string",
+          "enum": [
+            "graded",
+            "not_applicable",
+            "infrastructure_failure",
+            "timeout"
+          ]
+        },
+        "evaluator_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evaluation_contract": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  },
+  "type": "object",
+  "required": [
+    "trials",
+    "diagnostics",
+    "branches",
+    "grades"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "trials": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/trials"
+      }
+    },
+    "diagnostics": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/diagnostics"
+      }
+    },
+    "branches": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/branches"
+      }
+    },
+    "grades": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/grades"
+      }
+    }
+  }
+}

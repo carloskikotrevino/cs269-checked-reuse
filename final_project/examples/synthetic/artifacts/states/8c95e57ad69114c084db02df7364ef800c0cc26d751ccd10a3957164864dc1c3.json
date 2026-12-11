@@ -1,0 +1,1 @@
+{"files":{"rules.json":null},"public_history":[],"task":{"base_revision":"5e88f6806b6870ed8b28a4d9115474e6a0bc194bde0b6107a1c18c2451d49709","diagnostic_expected":0,"diagnostic_input":0,"issue":"Return the absolute value of any integer.","problem_family":"magnitude","public_expected":2,"public_input":2,"repository_id":"toy-repo-3","task_id":"toy-10"}}

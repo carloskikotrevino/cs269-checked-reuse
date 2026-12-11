@@ -1,0 +1,25 @@
+{
+  "purpose": "Two independent collections of each sealed run on the same host. The first was discarded after a CPU accounting fix in the supervisor. Timings differ. Everything else is compared here.",
+  "comparison": {
+    "eng-one-task": {
+      "state_objects": 2,
+      "candidate_objects": 1,
+      "identical_state_object_ids": true,
+      "identical_candidate_object_ids": true,
+      "identical_branch_candidates_statuses_and_fees": true,
+      "identical_grades": true,
+      "identical_diagnostic_outputs": true,
+      "branch_rows": 6
+    },
+    "eng-five-task": {
+      "state_objects": 12,
+      "candidate_objects": 13,
+      "identical_state_object_ids": true,
+      "identical_candidate_object_ids": true,
+      "identical_branch_candidates_statuses_and_fees": true,
+      "identical_grades": true,
+      "identical_diagnostic_outputs": true,
+      "branch_rows": 120
+    }
+  }
+}

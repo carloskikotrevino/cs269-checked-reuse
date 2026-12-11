@@ -1,0 +1,149 @@
+{
+  "case_measurements": {
+    "flash_terra": {
+      "fastest_was_position_1": 141,
+      "fuel_available": 1036,
+      "max_fuel": 3000000000,
+      "max_seconds": 0.4645639159716666,
+      "median_fuel": 780735902.5,
+      "median_seconds": 0.11692593747284263,
+      "min_fuel": 206149062,
+      "min_seconds": 0.030824667017441243,
+      "p95_seconds": 0.13146111475361977,
+      "shortest_input_was_fastest": 156,
+      "status_counts": {
+        "exit_1": 56,
+        "fuel": 26,
+        "pass": 904,
+        "wrong_answer": 50
+      },
+      "test_executions": 1036,
+      "with_competing_test_times": 372
+    },
+    "qwen_fable": {
+      "fastest_was_position_1": 152,
+      "fuel_available": 1036,
+      "max_fuel": 3000000000,
+      "max_seconds": 0.48327879095450044,
+      "median_fuel": 777990799.5,
+      "median_seconds": 0.11661914599244483,
+      "min_fuel": 206194694,
+      "min_seconds": 0.03060158301377669,
+      "p95_seconds": 0.12714463523298036,
+      "shortest_input_was_fastest": 140,
+      "status_counts": {
+        "exit_1": 189,
+        "fuel": 20,
+        "pass": 706,
+        "wrong_answer": 121
+      },
+      "test_executions": 1036,
+      "with_competing_test_times": 372
+    }
+  },
+  "distinct_task_test_pairs": 259,
+  "repeated_within_problem_fixtures": 0,
+  "roles": {
+    "flash_terra": {
+      "all": {
+        "contests": 51,
+        "draws": 400,
+        "mixed_contests": 9,
+        "mixed_draws": 19,
+        "mixed_roots": 9,
+        "ordered_gross_over_first": 0.895,
+        "roots": 100
+      },
+      "eval": {
+        "contests": 15,
+        "draws": 124,
+        "mixed_contests": 1,
+        "mixed_draws": 1,
+        "mixed_roots": 1,
+        "ordered_gross_over_first": 1.5,
+        "roots": 31
+      },
+      "fit": {
+        "contests": 20,
+        "draws": 148,
+        "mixed_contests": 3,
+        "mixed_draws": 4,
+        "mixed_roots": 3,
+        "ordered_gross_over_first": 0.0,
+        "roots": 37
+      },
+      "guard": {
+        "contests": 8,
+        "draws": 52,
+        "mixed_contests": 1,
+        "mixed_draws": 1,
+        "mixed_roots": 1,
+        "ordered_gross_over_first": 1.9230769230769231,
+        "roots": 13
+      },
+      "selection": {
+        "contests": 8,
+        "draws": 76,
+        "mixed_contests": 4,
+        "mixed_draws": 13,
+        "mixed_roots": 4,
+        "ordered_gross_over_first": 0.0,
+        "roots": 19
+      }
+    },
+    "qwen_fable": {
+      "all": {
+        "contests": 51,
+        "draws": 400,
+        "mixed_contests": 9,
+        "mixed_draws": 14,
+        "mixed_roots": 9,
+        "ordered_gross_over_first": 1.465,
+        "roots": 100
+      },
+      "eval": {
+        "contests": 15,
+        "draws": 124,
+        "mixed_contests": 3,
+        "mixed_draws": 3,
+        "mixed_roots": 3,
+        "ordered_gross_over_first": 1.3870967741935485,
+        "roots": 31
+      },
+      "fit": {
+        "contests": 20,
+        "draws": 148,
+        "mixed_contests": 2,
+        "mixed_draws": 3,
+        "mixed_roots": 2,
+        "ordered_gross_over_first": 1.2567567567567568,
+        "roots": 37
+      },
+      "guard": {
+        "contests": 8,
+        "draws": 52,
+        "mixed_contests": 0,
+        "mixed_draws": 0,
+        "mixed_roots": 0,
+        "ordered_gross_over_first": 0.0,
+        "roots": 13
+      },
+      "selection": {
+        "contests": 8,
+        "draws": 76,
+        "mixed_contests": 4,
+        "mixed_draws": 8,
+        "mixed_roots": 4,
+        "ordered_gross_over_first": 0.39473684210526316,
+        "roots": 19
+      }
+    }
+  },
+  "tests_per_root": {
+    "1": 7,
+    "2": 36,
+    "3": 48,
+    "4": 9
+  },
+  "unique_roots": 100
+}

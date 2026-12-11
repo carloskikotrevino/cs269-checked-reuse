@@ -1,0 +1,7 @@
+first_arm,second_arm,stratum,first_outcome,second_outcome,draws_in_cell,all_draws_in_stratum,all_tasks_in_stratum
+blind,guided,all,wrong,wrong,1,1,1
+blind,guided,initial_wrong,wrong,wrong,1,1,1
+blind,restart,all,wrong,wrong,1,1,1
+blind,restart,initial_wrong,wrong,wrong,1,1,1
+guided,restart,all,wrong,wrong,1,1,1
+guided,restart,initial_wrong,wrong,wrong,1,1,1

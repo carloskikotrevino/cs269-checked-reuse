@@ -1,0 +1,7 @@
+{
+  "experiment_id": "synthetic-paired-1",
+  "seed": 269,
+  "limits": {"initial": 4, "diagnostic": 2, "deliver": 0, "blind": 3, "guided": 3, "restart": 7, "abstain": 0, "larger_initial": 8},
+  "budgets": [15, 15, 15, 15, 15, 15, 15, 8, 4, 15, 15, 15],
+  "draws": 2
+}

@@ -1,0 +1,49 @@
+{
+  "hosts": {
+    "sealed_run": {
+      "logical_cpus": 2,
+      "machine": "x86_64",
+      "python": "3.12.3",
+      "release": "6.18.44-fc-v1478",
+      "system": "Linux"
+    },
+    "replay": {
+      "logical_cpus": 4,
+      "machine": "aarch64",
+      "python": "3.12.16",
+      "release": "6.8.0-149-generic",
+      "system": "Linux"
+    }
+  },
+  "sandbox": {
+    "sealed_run": "bubblewrap 0.9.0",
+    "replay": "bubblewrap 0.6.1"
+  },
+  "same_five_tasks_selected": true,
+  "identical_public_bundles_31_tasks": true,
+  "identical_grader_only_bundles": true,
+  "identical_state_object_ids": true,
+  "identical_candidate_object_ids": true,
+  "identical_branch_candidates_statuses_fees_and_evaluation_counts": true,
+  "identical_initial_fees": true,
+  "identical_diagnostic_outputs": true,
+  "identical_grades": true,
+  "identical_control_grades": true,
+  "collection_totals": {
+    "sealed_run": {
+      "candidate_evaluations": 7252,
+      "cpu_seconds": 218.7349,
+      "sandbox_launches": 388,
+      "units": 364.6,
+      "wall_seconds": 234.8426
+    },
+    "replay": {
+      "candidate_evaluations": 7252,
+      "cpu_seconds": 149.4187,
+      "sandbox_launches": 388,
+      "units": 364.6,
+      "wall_seconds": 173.1267
+    }
+  },
+  "identical_policy_counts_fees_and_utilities": true
+}

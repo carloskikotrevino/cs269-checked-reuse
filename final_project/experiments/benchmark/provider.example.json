@@ -1,0 +1,10 @@
+{
+  "purpose": "configuration example for a future host-side inference broker",
+  "enabled": false,
+  "backend": "anthropic",
+  "model_id": null,
+  "credential_environment_variable": "ANTHROPIC_API_KEY",
+  "max_total_requests": 0,
+  "max_total_usd": 0,
+  "authorization_id": null
+}

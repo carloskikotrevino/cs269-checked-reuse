@@ -1,0 +1,382 @@
+{
+  "primary": {
+    "draws": 24,
+    "unique_inputs": 24,
+    "procedural_errors": 20,
+    "procedural_error_ids": [
+      "cinema-01",
+      "cinema-02",
+      "cinema-03",
+      "cinema-04",
+      "cinema-05",
+      "cinema-06",
+      "loans-01",
+      "loans-02",
+      "loans-03",
+      "loans-04",
+      "loans-05",
+      "loans-06",
+      "rail-01",
+      "rail-03",
+      "rail-04",
+      "rail-06",
+      "weather-01",
+      "weather-03",
+      "weather-04",
+      "weather-06"
+    ],
+    "strict": {
+      "correct": 5,
+      "accepted": 5,
+      "recovered": 5,
+      "recovered_ids": [
+        "loans-05",
+        "rail-01",
+        "rail-03",
+        "weather-01",
+        "weather-03"
+      ],
+      "unrecovered_ids": [
+        "cinema-01",
+        "cinema-02",
+        "cinema-03",
+        "cinema-04",
+        "cinema-05",
+        "cinema-06",
+        "loans-01",
+        "loans-02",
+        "loans-03",
+        "loans-04",
+        "loans-06",
+        "rail-04",
+        "rail-06",
+        "weather-04",
+        "weather-06"
+      ],
+      "outcomes": {
+        "no_candidate": 19,
+        "passed": 5
+      },
+      "decoder_statuses": {
+        "invalid_output": 19,
+        "ok": 5
+      }
+    },
+    "extraction": {
+      "correct": 24,
+      "accepted": 24,
+      "recovered": 20,
+      "recovered_ids": [
+        "cinema-01",
+        "cinema-02",
+        "cinema-03",
+        "cinema-04",
+        "cinema-05",
+        "cinema-06",
+        "loans-01",
+        "loans-02",
+        "loans-03",
+        "loans-04",
+        "loans-05",
+        "loans-06",
+        "rail-01",
+        "rail-03",
+        "rail-04",
+        "rail-06",
+        "weather-01",
+        "weather-03",
+        "weather-04",
+        "weather-06"
+      ],
+      "unrecovered_ids": [],
+      "outcomes": {
+        "passed": 24
+      },
+      "decoder_statuses": {
+        "accepted": 24
+      }
+    },
+    "paired_recovery_counts": {
+      "both": 5,
+      "strict_only": 0,
+      "extraction_only": 15,
+      "neither": 0
+    }
+  },
+  "repeat_draws": {
+    "draws": 0,
+    "unique_inputs": 0,
+    "procedural_errors": 0,
+    "procedural_error_ids": [],
+    "strict": {
+      "correct": 0,
+      "accepted": 0,
+      "recovered": 0,
+      "recovered_ids": [],
+      "unrecovered_ids": [],
+      "outcomes": {},
+      "decoder_statuses": {}
+    },
+    "extraction": {
+      "correct": 0,
+      "accepted": 0,
+      "recovered": 0,
+      "recovered_ids": [],
+      "unrecovered_ids": [],
+      "outcomes": {},
+      "decoder_statuses": {}
+    },
+    "paired_recovery_counts": {
+      "both": 0,
+      "strict_only": 0,
+      "extraction_only": 0,
+      "neither": 0
+    }
+  },
+  "by_root": {
+    "cinema": {
+      "draws": 6,
+      "unique_inputs": 6,
+      "procedural_errors": 6,
+      "procedural_error_ids": [
+        "cinema-01",
+        "cinema-02",
+        "cinema-03",
+        "cinema-04",
+        "cinema-05",
+        "cinema-06"
+      ],
+      "strict": {
+        "correct": 0,
+        "accepted": 0,
+        "recovered": 0,
+        "recovered_ids": [],
+        "unrecovered_ids": [
+          "cinema-01",
+          "cinema-02",
+          "cinema-03",
+          "cinema-04",
+          "cinema-05",
+          "cinema-06"
+        ],
+        "outcomes": {
+          "no_candidate": 6
+        },
+        "decoder_statuses": {
+          "invalid_output": 6
+        }
+      },
+      "extraction": {
+        "correct": 6,
+        "accepted": 6,
+        "recovered": 6,
+        "recovered_ids": [
+          "cinema-01",
+          "cinema-02",
+          "cinema-03",
+          "cinema-04",
+          "cinema-05",
+          "cinema-06"
+        ],
+        "unrecovered_ids": [],
+        "outcomes": {
+          "passed": 6
+        },
+        "decoder_statuses": {
+          "accepted": 6
+        }
+      },
+      "paired_recovery_counts": {
+        "both": 0,
+        "strict_only": 0,
+        "extraction_only": 6,
+        "neither": 0
+      }
+    },
+    "loans": {
+      "draws": 6,
+      "unique_inputs": 6,
+      "procedural_errors": 6,
+      "procedural_error_ids": [
+        "loans-01",
+        "loans-02",
+        "loans-03",
+        "loans-04",
+        "loans-05",
+        "loans-06"
+      ],
+      "strict": {
+        "correct": 1,
+        "accepted": 1,
+        "recovered": 1,
+        "recovered_ids": [
+          "loans-05"
+        ],
+        "unrecovered_ids": [
+          "loans-01",
+          "loans-02",
+          "loans-03",
+          "loans-04",
+          "loans-06"
+        ],
+        "outcomes": {
+          "no_candidate": 5,
+          "passed": 1
+        },
+        "decoder_statuses": {
+          "invalid_output": 5,
+          "ok": 1
+        }
+      },
+      "extraction": {
+        "correct": 6,
+        "accepted": 6,
+        "recovered": 6,
+        "recovered_ids": [
+          "loans-01",
+          "loans-02",
+          "loans-03",
+          "loans-04",
+          "loans-05",
+          "loans-06"
+        ],
+        "unrecovered_ids": [],
+        "outcomes": {
+          "passed": 6
+        },
+        "decoder_statuses": {
+          "accepted": 6
+        }
+      },
+      "paired_recovery_counts": {
+        "both": 1,
+        "strict_only": 0,
+        "extraction_only": 5,
+        "neither": 0
+      }
+    },
+    "rail": {
+      "draws": 6,
+      "unique_inputs": 6,
+      "procedural_errors": 4,
+      "procedural_error_ids": [
+        "rail-01",
+        "rail-03",
+        "rail-04",
+        "rail-06"
+      ],
+      "strict": {
+        "correct": 2,
+        "accepted": 2,
+        "recovered": 2,
+        "recovered_ids": [
+          "rail-01",
+          "rail-03"
+        ],
+        "unrecovered_ids": [
+          "rail-04",
+          "rail-06"
+        ],
+        "outcomes": {
+          "passed": 2,
+          "no_candidate": 4
+        },
+        "decoder_statuses": {
+          "ok": 2,
+          "invalid_output": 4
+        }
+      },
+      "extraction": {
+        "correct": 6,
+        "accepted": 6,
+        "recovered": 4,
+        "recovered_ids": [
+          "rail-01",
+          "rail-03",
+          "rail-04",
+          "rail-06"
+        ],
+        "unrecovered_ids": [],
+        "outcomes": {
+          "passed": 6
+        },
+        "decoder_statuses": {
+          "accepted": 6
+        }
+      },
+      "paired_recovery_counts": {
+        "both": 2,
+        "strict_only": 0,
+        "extraction_only": 2,
+        "neither": 0
+      }
+    },
+    "weather": {
+      "draws": 6,
+      "unique_inputs": 6,
+      "procedural_errors": 4,
+      "procedural_error_ids": [
+        "weather-01",
+        "weather-03",
+        "weather-04",
+        "weather-06"
+      ],
+      "strict": {
+        "correct": 2,
+        "accepted": 2,
+        "recovered": 2,
+        "recovered_ids": [
+          "weather-01",
+          "weather-03"
+        ],
+        "unrecovered_ids": [
+          "weather-04",
+          "weather-06"
+        ],
+        "outcomes": {
+          "passed": 2,
+          "no_candidate": 4
+        },
+        "decoder_statuses": {
+          "ok": 2,
+          "invalid_output": 4
+        }
+      },
+      "extraction": {
+        "correct": 6,
+        "accepted": 6,
+        "recovered": 4,
+        "recovered_ids": [
+          "weather-01",
+          "weather-03",
+          "weather-04",
+          "weather-06"
+        ],
+        "unrecovered_ids": [],
+        "outcomes": {
+          "passed": 6
+        },
+        "decoder_statuses": {
+          "accepted": 6
+        }
+      },
+      "paired_recovery_counts": {
+        "both": 2,
+        "strict_only": 0,
+        "extraction_only": 2,
+        "neither": 0
+      }
+    }
+  },
+  "candidates_sha256": "bb6779bba6787d3facd508b7741a46254c56859da0a2be1198e2b49bcd1d6e4f",
+  "extractor_freeze_sha256": "533252ed44c7f8e4ac4ff1be08018ecf9658e7c5809f0a6a66c8fef9bc553019",
+  "frozen_benchmark_sha256": {
+    "recovery_aware_v3/benchmark/results/public_tasks.jsonl": "3525e85b3eff1a6cfc66f40ad3b98046397798a73a3394ae99f32ef3034d5289",
+    "recovery_aware_v3/benchmark/results/private/paired_test.jsonl": "1bab55be7dbccfe2befdfa0d52ad6e4d4c3565c5126e4d356fff524673aacd8a",
+    "recovery_aware_v3/benchmark/results/private/reference.jsonl": "0b862668f5538823a81d0dfb7dfd194dbfb72714a12cd93d7f842854984fa575",
+    "recovery_aware_v3/benchmark/sql.py": "31427a029d17e050f1b85d906196756147f84315b6dcf95afba6a627529f052c",
+    "recovery_aware_v3/benchmark/build.py": "c4ee9615e40b0abfb36d57defe02265be75089e52048b1784565aa037b7eb797"
+  },
+  "fixtures_per_input": 8,
+  "interpretation": "A recovery is a suite-passing fresh SQL candidate paired with a failed frozen skill. The two decoders see the same saved response. Primary results count each task once."
+}

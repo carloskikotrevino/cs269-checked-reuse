@@ -1,0 +1,300 @@
+[
+  {
+    "diagnostic_cases": 2,
+    "excluded_cases": [],
+    "feasible_cases": 9,
+    "grader_only_cases": 5,
+    "official_cases": 9,
+    "task_id": "quixbugs__bitcount",
+    "workflow_cases": 2
+  },
+  {
+    "diagnostic_cases": 1,
+    "excluded_cases": [],
+    "feasible_cases": 7,
+    "grader_only_cases": 5,
+    "official_cases": 7,
+    "task_id": "quixbugs__bucketsort",
+    "workflow_cases": 1
+  },
+  {
+    "diagnostic_cases": 1,
+    "excluded_cases": [],
+    "feasible_cases": 7,
+    "grader_only_cases": 5,
+    "official_cases": 7,
+    "task_id": "quixbugs__find_first_in_sorted",
+    "workflow_cases": 1
+  },
+  {
+    "diagnostic_cases": 1,
+    "excluded_cases": [],
+    "feasible_cases": 7,
+    "grader_only_cases": 5,
+    "official_cases": 7,
+    "task_id": "quixbugs__find_in_sorted",
+    "workflow_cases": 1
+  },
+  {
+    "diagnostic_cases": 1,
+    "excluded_cases": [],
+    "feasible_cases": 7,
+    "grader_only_cases": 5,
+    "official_cases": 7,
+    "task_id": "quixbugs__flatten",
+    "workflow_cases": 1
+  },
+  {
+    "diagnostic_cases": 1,
+    "excluded_cases": [],
+    "feasible_cases": 6,
+    "grader_only_cases": 4,
+    "official_cases": 6,
+    "task_id": "quixbugs__gcd",
+    "workflow_cases": 1
+  },
+  {
+    "diagnostic_cases": 2,
+    "excluded_cases": [],
+    "feasible_cases": 11,
+    "grader_only_cases": 7,
+    "official_cases": 11,
+    "task_id": "quixbugs__get_factors",
+    "workflow_cases": 2
+  },
+  {
+    "diagnostic_cases": 2,
+    "excluded_cases": [],
+    "feasible_cases": 8,
+    "grader_only_cases": 4,
+    "official_cases": 8,
+    "task_id": "quixbugs__hanoi",
+    "workflow_cases": 2
+  },
+  {
+    "diagnostic_cases": 1,
+    "excluded_cases": [],
+    "feasible_cases": 3,
+    "grader_only_cases": 1,
+    "official_cases": 3,
+    "task_id": "quixbugs__is_valid_parenthesization",
+    "workflow_cases": 1
+  },
+  {
+    "diagnostic_cases": 1,
+    "excluded_cases": [],
+    "feasible_cases": 4,
+    "grader_only_cases": 2,
+    "official_cases": 4,
+    "task_id": "quixbugs__kheapsort",
+    "workflow_cases": 1
+  },
+  {
+    "diagnostic_cases": 2,
+    "excluded_cases": [
+      {
+        "id": "knapsack-case09",
+        "reason": "reference too slow for the per-case limit"
+      }
+    ],
+    "feasible_cases": 9,
+    "grader_only_cases": 5,
+    "official_cases": 10,
+    "task_id": "quixbugs__knapsack",
+    "workflow_cases": 2
+  },
+  {
+    "diagnostic_cases": 1,
+    "excluded_cases": [],
+    "feasible_cases": 7,
+    "grader_only_cases": 5,
+    "official_cases": 7,
+    "task_id": "quixbugs__kth",
+    "workflow_cases": 1
+  },
+  {
+    "diagnostic_cases": 2,
+    "excluded_cases": [],
+    "feasible_cases": 9,
+    "grader_only_cases": 5,
+    "official_cases": 9,
+    "task_id": "quixbugs__lcs_length",
+    "workflow_cases": 2
+  },
+  {
+    "diagnostic_cases": 1,
+    "excluded_cases": [
+      {
+        "id": "levenshtein-case02",
+        "reason": "reference too slow for the per-case limit"
+      },
+      {
+        "id": "levenshtein-case03",
+        "reason": "reference too slow for the per-case limit"
+      }
+    ],
+    "feasible_cases": 5,
+    "grader_only_cases": 3,
+    "official_cases": 7,
+    "task_id": "quixbugs__levenshtein",
+    "workflow_cases": 1
+  },
+  {
+    "diagnostic_cases": 3,
+    "excluded_cases": [],
+    "feasible_cases": 12,
+    "grader_only_cases": 6,
+    "official_cases": 12,
+    "task_id": "quixbugs__lis",
+    "workflow_cases": 3
+  },
+  {
+    "diagnostic_cases": 2,
+    "excluded_cases": [
+      {
+        "id": "longest_common_subsequence-case03",
+        "reason": "reference too slow for the per-case limit"
+      }
+    ],
+    "feasible_cases": 9,
+    "grader_only_cases": 5,
+    "official_cases": 10,
+    "task_id": "quixbugs__longest_common_subsequence",
+    "workflow_cases": 2
+  },
+  {
+    "diagnostic_cases": 1,
+    "excluded_cases": [],
+    "feasible_cases": 6,
+    "grader_only_cases": 4,
+    "official_cases": 6,
+    "task_id": "quixbugs__max_sublist_sum",
+    "workflow_cases": 1
+  },
+  {
+    "diagnostic_cases": 3,
+    "excluded_cases": [],
+    "feasible_cases": 14,
+    "grader_only_cases": 8,
+    "official_cases": 14,
+    "task_id": "quixbugs__mergesort",
+    "workflow_cases": 3
+  },
+  {
+    "diagnostic_cases": 1,
+    "excluded_cases": [],
+    "feasible_cases": 5,
+    "grader_only_cases": 3,
+    "official_cases": 5,
+    "task_id": "quixbugs__next_palindrome",
+    "workflow_cases": 1
+  },
+  {
+    "diagnostic_cases": 2,
+    "excluded_cases": [],
+    "feasible_cases": 8,
+    "grader_only_cases": 4,
+    "official_cases": 8,
+    "task_id": "quixbugs__next_permutation",
+    "workflow_cases": 2
+  },
+  {
+    "diagnostic_cases": 1,
+    "excluded_cases": [],
+    "feasible_cases": 5,
+    "grader_only_cases": 3,
+    "official_cases": 5,
+    "task_id": "quixbugs__pascal",
+    "workflow_cases": 1
+  },
+  {
+    "diagnostic_cases": 2,
+    "excluded_cases": [],
+    "feasible_cases": 10,
+    "grader_only_cases": 6,
+    "official_cases": 10,
+    "task_id": "quixbugs__possible_change",
+    "workflow_cases": 2
+  },
+  {
+    "diagnostic_cases": 1,
+    "excluded_cases": [],
+    "feasible_cases": 5,
+    "grader_only_cases": 3,
+    "official_cases": 5,
+    "task_id": "quixbugs__powerset",
+    "workflow_cases": 1
+  },
+  {
+    "diagnostic_cases": 3,
+    "excluded_cases": [],
+    "feasible_cases": 13,
+    "grader_only_cases": 7,
+    "official_cases": 13,
+    "task_id": "quixbugs__quicksort",
+    "workflow_cases": 3
+  },
+  {
+    "diagnostic_cases": 1,
+    "excluded_cases": [],
+    "feasible_cases": 6,
+    "grader_only_cases": 4,
+    "official_cases": 6,
+    "task_id": "quixbugs__rpn_eval",
+    "workflow_cases": 1
+  },
+  {
+    "diagnostic_cases": 1,
+    "excluded_cases": [],
+    "feasible_cases": 6,
+    "grader_only_cases": 4,
+    "official_cases": 6,
+    "task_id": "quixbugs__shunting_yard",
+    "workflow_cases": 1
+  },
+  {
+    "diagnostic_cases": 1,
+    "excluded_cases": [],
+    "feasible_cases": 6,
+    "grader_only_cases": 4,
+    "official_cases": 6,
+    "task_id": "quixbugs__sieve",
+    "workflow_cases": 1
+  },
+  {
+    "diagnostic_cases": 1,
+    "excluded_cases": [],
+    "feasible_cases": 7,
+    "grader_only_cases": 5,
+    "official_cases": 7,
+    "task_id": "quixbugs__sqrt",
+    "workflow_cases": 1
+  },
+  {
+    "diagnostic_cases": 3,
+    "excluded_cases": [],
+    "feasible_cases": 12,
+    "grader_only_cases": 6,
+    "official_cases": 12,
+    "task_id": "quixbugs__subsequences",
+    "workflow_cases": 3
+  },
+  {
+    "diagnostic_cases": 2,
+    "excluded_cases": [],
+    "feasible_cases": 10,
+    "grader_only_cases": 6,
+    "official_cases": 10,
+    "task_id": "quixbugs__to_base",
+    "workflow_cases": 2
+  },
+  {
+    "diagnostic_cases": 1,
+    "excluded_cases": [],
+    "feasible_cases": 5,
+    "grader_only_cases": 3,
+    "official_cases": 5,
+    "task_id": "quixbugs__wrap",
+    "workflow_cases": 1
+  }
+]

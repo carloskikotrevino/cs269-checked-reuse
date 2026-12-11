@@ -1,0 +1,632 @@
+{
+  "status": "all_exact_checks_passed",
+  "evidence_type": "exact numerical/theoretical checks, not empirical model results",
+  "method": "fractions.Fraction; complete observation-policy enumeration and exact subset enumeration",
+  "python_version": "3.12.16",
+  "source_sha256": "510c4bd62b8db4484dfe9ade14610869dcb9109e4f02c119b013fd97bf110af2",
+  "parameters": {
+    "V": 100,
+    "L": 100,
+    "c_P": 1,
+    "c_V": 1,
+    "c_T": 10,
+    "restore": 2
+  },
+  "routing_counterexample": [
+    {
+      "name": "A",
+      "joint_distribution": [
+        {
+          "observation": "pass",
+          "P_correct": 0,
+          "T_correct": 0,
+          "probability": {
+            "exact": "1/100",
+            "decimal": 0.01
+          }
+        },
+        {
+          "observation": "pass",
+          "P_correct": 0,
+          "T_correct": 1,
+          "probability": {
+            "exact": "9/100",
+            "decimal": 0.09
+          }
+        },
+        {
+          "observation": "pass",
+          "P_correct": 1,
+          "T_correct": 0,
+          "probability": {
+            "exact": "9/125",
+            "decimal": 0.072
+          }
+        },
+        {
+          "observation": "pass",
+          "P_correct": 1,
+          "T_correct": 1,
+          "probability": {
+            "exact": "81/125",
+            "decimal": 0.648
+          }
+        },
+        {
+          "observation": "reject",
+          "P_correct": 0,
+          "T_correct": 0,
+          "probability": {
+            "exact": "1/100",
+            "decimal": 0.01
+          }
+        },
+        {
+          "observation": "reject",
+          "P_correct": 0,
+          "T_correct": 1,
+          "probability": {
+            "exact": "9/100",
+            "decimal": 0.09
+          }
+        },
+        {
+          "observation": "reject",
+          "P_correct": 1,
+          "T_correct": 0,
+          "probability": {
+            "exact": "1/125",
+            "decimal": 0.008
+          }
+        },
+        {
+          "observation": "reject",
+          "P_correct": 1,
+          "T_correct": 1,
+          "probability": {
+            "exact": "9/125",
+            "decimal": 0.072
+          }
+        }
+      ],
+      "verified_marginals": {
+        "P_correct": {
+          "exact": "4/5",
+          "decimal": 0.8
+        },
+        "T_correct": {
+          "exact": "9/10",
+          "decimal": 0.9
+        },
+        "detect": {
+          "exact": "1/2",
+          "decimal": 0.5
+        },
+        "false_reject": {
+          "exact": "1/10",
+          "decimal": 0.1
+        }
+      },
+      "branches": {
+        "pass": {
+          "probability": {
+            "exact": "41/50",
+            "decimal": 0.82
+          },
+          "candidate_correctness": {
+            "exact": "36/41",
+            "decimal": 0.8780487804878049
+          },
+          "fallback_correctness": {
+            "exact": "9/10",
+            "decimal": 0.9
+          },
+          "continuation_values": {
+            "return_P": {
+              "exact": "3100/41",
+              "decimal": 75.60975609756098
+            },
+            "fallback_T": {
+              "exact": "68",
+              "decimal": 68.0
+            },
+            "abstain": {
+              "exact": "0",
+              "decimal": 0.0
+            }
+          },
+          "optimal_action": "return_P"
+        },
+        "reject": {
+          "probability": {
+            "exact": "9/50",
+            "decimal": 0.18
+          },
+          "candidate_correctness": {
+            "exact": "4/9",
+            "decimal": 0.4444444444444444
+          },
+          "fallback_correctness": {
+            "exact": "9/10",
+            "decimal": 0.9
+          },
+          "continuation_values": {
+            "return_P": {
+              "exact": "-100/9",
+              "decimal": -11.11111111111111
+            },
+            "fallback_T": {
+              "exact": "68",
+              "decimal": 68.0
+            },
+            "abstain": {
+              "exact": "0",
+              "decimal": 0.0
+            }
+          },
+          "optimal_action": "fallback_T"
+        }
+      },
+      "complete_policy_count": 9,
+      "complete_policy_values": [
+        {
+          "policy": {
+            "pass": "return_P",
+            "reject": "return_P"
+          },
+          "utility": {
+            "exact": "58",
+            "decimal": 58.0
+          }
+        },
+        {
+          "policy": {
+            "pass": "return_P",
+            "reject": "fallback_T"
+          },
+          "utility": {
+            "exact": "1806/25",
+            "decimal": 72.24
+          }
+        },
+        {
+          "policy": {
+            "pass": "return_P",
+            "reject": "abstain"
+          },
+          "utility": {
+            "exact": "60",
+            "decimal": 60.0
+          }
+        },
+        {
+          "policy": {
+            "pass": "fallback_T",
+            "reject": "return_P"
+          },
+          "utility": {
+            "exact": "1294/25",
+            "decimal": 51.76
+          }
+        },
+        {
+          "policy": {
+            "pass": "fallback_T",
+            "reject": "fallback_T"
+          },
+          "utility": {
+            "exact": "66",
+            "decimal": 66.0
+          }
+        },
+        {
+          "policy": {
+            "pass": "fallback_T",
+            "reject": "abstain"
+          },
+          "utility": {
+            "exact": "1344/25",
+            "decimal": 53.76
+          }
+        },
+        {
+          "policy": {
+            "pass": "abstain",
+            "reject": "return_P"
+          },
+          "utility": {
+            "exact": "-4",
+            "decimal": -4.0
+          }
+        },
+        {
+          "policy": {
+            "pass": "abstain",
+            "reject": "fallback_T"
+          },
+          "utility": {
+            "exact": "256/25",
+            "decimal": 10.24
+          }
+        },
+        {
+          "policy": {
+            "pass": "abstain",
+            "reject": "abstain"
+          },
+          "utility": {
+            "exact": "-2",
+            "decimal": -2.0
+          }
+        }
+      ],
+      "optimal_checked_P": {
+        "exact": "1806/25",
+        "decimal": 72.24
+      },
+      "formula_equals_complete_enumeration": true,
+      "restricted_accept_pass_value": {
+        "exact": "1806/25",
+        "decimal": 72.24
+      },
+      "forced_accept_pass_recover_reject_value": {
+        "exact": "1806/25",
+        "decimal": 72.24
+      },
+      "initial_values": {
+        "checked_P": {
+          "exact": "1806/25",
+          "decimal": 72.24
+        },
+        "direct_T": {
+          "exact": "70",
+          "decimal": 70.0
+        },
+        "direct_P": {
+          "exact": "59",
+          "decimal": 59.0
+        },
+        "abstain": {
+          "exact": "0",
+          "decimal": 0.0
+        }
+      },
+      "optimal_initial_route": "checked_P"
+    },
+    {
+      "name": "B",
+      "joint_distribution": [
+        {
+          "observation": "pass",
+          "P_correct": 0,
+          "T_correct": 0,
+          "probability": {
+            "exact": "1/820",
+            "decimal": 0.0012195121951219512
+          }
+        },
+        {
+          "observation": "pass",
+          "P_correct": 0,
+          "T_correct": 1,
+          "probability": {
+            "exact": "81/820",
+            "decimal": 0.09878048780487805
+          }
+        },
+        {
+          "observation": "pass",
+          "P_correct": 1,
+          "T_correct": 0,
+          "probability": {
+            "exact": "9/1025",
+            "decimal": 0.00878048780487805
+          }
+        },
+        {
+          "observation": "pass",
+          "P_correct": 1,
+          "T_correct": 1,
+          "probability": {
+            "exact": "729/1025",
+            "decimal": 0.7112195121951219
+          }
+        },
+        {
+          "observation": "reject",
+          "P_correct": 0,
+          "T_correct": 0,
+          "probability": {
+            "exact": "1/20",
+            "decimal": 0.05
+          }
+        },
+        {
+          "observation": "reject",
+          "P_correct": 0,
+          "T_correct": 1,
+          "probability": {
+            "exact": "1/20",
+            "decimal": 0.05
+          }
+        },
+        {
+          "observation": "reject",
+          "P_correct": 1,
+          "T_correct": 0,
+          "probability": {
+            "exact": "1/25",
+            "decimal": 0.04
+          }
+        },
+        {
+          "observation": "reject",
+          "P_correct": 1,
+          "T_correct": 1,
+          "probability": {
+            "exact": "1/25",
+            "decimal": 0.04
+          }
+        }
+      ],
+      "verified_marginals": {
+        "P_correct": {
+          "exact": "4/5",
+          "decimal": 0.8
+        },
+        "T_correct": {
+          "exact": "9/10",
+          "decimal": 0.9
+        },
+        "detect": {
+          "exact": "1/2",
+          "decimal": 0.5
+        },
+        "false_reject": {
+          "exact": "1/10",
+          "decimal": 0.1
+        }
+      },
+      "branches": {
+        "pass": {
+          "probability": {
+            "exact": "41/50",
+            "decimal": 0.82
+          },
+          "candidate_correctness": {
+            "exact": "36/41",
+            "decimal": 0.8780487804878049
+          },
+          "fallback_correctness": {
+            "exact": "81/82",
+            "decimal": 0.9878048780487805
+          },
+          "continuation_values": {
+            "return_P": {
+              "exact": "3100/41",
+              "decimal": 75.60975609756098
+            },
+            "fallback_T": {
+              "exact": "3508/41",
+              "decimal": 85.5609756097561
+            },
+            "abstain": {
+              "exact": "0",
+              "decimal": 0.0
+            }
+          },
+          "optimal_action": "fallback_T"
+        },
+        "reject": {
+          "probability": {
+            "exact": "9/50",
+            "decimal": 0.18
+          },
+          "candidate_correctness": {
+            "exact": "4/9",
+            "decimal": 0.4444444444444444
+          },
+          "fallback_correctness": {
+            "exact": "1/2",
+            "decimal": 0.5
+          },
+          "continuation_values": {
+            "return_P": {
+              "exact": "-100/9",
+              "decimal": -11.11111111111111
+            },
+            "fallback_T": {
+              "exact": "-12",
+              "decimal": -12.0
+            },
+            "abstain": {
+              "exact": "0",
+              "decimal": 0.0
+            }
+          },
+          "optimal_action": "abstain"
+        }
+      },
+      "complete_policy_count": 9,
+      "complete_policy_values": [
+        {
+          "policy": {
+            "pass": "return_P",
+            "reject": "return_P"
+          },
+          "utility": {
+            "exact": "58",
+            "decimal": 58.0
+          }
+        },
+        {
+          "policy": {
+            "pass": "return_P",
+            "reject": "fallback_T"
+          },
+          "utility": {
+            "exact": "1446/25",
+            "decimal": 57.84
+          }
+        },
+        {
+          "policy": {
+            "pass": "return_P",
+            "reject": "abstain"
+          },
+          "utility": {
+            "exact": "60",
+            "decimal": 60.0
+          }
+        },
+        {
+          "policy": {
+            "pass": "fallback_T",
+            "reject": "return_P"
+          },
+          "utility": {
+            "exact": "1654/25",
+            "decimal": 66.16
+          }
+        },
+        {
+          "policy": {
+            "pass": "fallback_T",
+            "reject": "fallback_T"
+          },
+          "utility": {
+            "exact": "66",
+            "decimal": 66.0
+          }
+        },
+        {
+          "policy": {
+            "pass": "fallback_T",
+            "reject": "abstain"
+          },
+          "utility": {
+            "exact": "1704/25",
+            "decimal": 68.16
+          }
+        },
+        {
+          "policy": {
+            "pass": "abstain",
+            "reject": "return_P"
+          },
+          "utility": {
+            "exact": "-4",
+            "decimal": -4.0
+          }
+        },
+        {
+          "policy": {
+            "pass": "abstain",
+            "reject": "fallback_T"
+          },
+          "utility": {
+            "exact": "-104/25",
+            "decimal": -4.16
+          }
+        },
+        {
+          "policy": {
+            "pass": "abstain",
+            "reject": "abstain"
+          },
+          "utility": {
+            "exact": "-2",
+            "decimal": -2.0
+          }
+        }
+      ],
+      "optimal_checked_P": {
+        "exact": "1704/25",
+        "decimal": 68.16
+      },
+      "formula_equals_complete_enumeration": true,
+      "restricted_accept_pass_value": {
+        "exact": "60",
+        "decimal": 60.0
+      },
+      "forced_accept_pass_recover_reject_value": {
+        "exact": "1446/25",
+        "decimal": 57.84
+      },
+      "initial_values": {
+        "checked_P": {
+          "exact": "1704/25",
+          "decimal": 68.16
+        },
+        "direct_T": {
+          "exact": "70",
+          "decimal": 70.0
+        },
+        "direct_P": {
+          "exact": "59",
+          "decimal": 59.0
+        },
+        "abstain": {
+          "exact": "0",
+          "decimal": 0.0
+        }
+      },
+      "optimal_initial_route": "direct_T"
+    }
+  ],
+  "audit_identity": {
+    "enumerated_parameter_triples": 284,
+    "all_equal_exactly": true,
+    "n_range": [
+      1,
+      8
+    ],
+    "examples": [
+      {
+        "n": 64,
+        "k": 8,
+        "m": 1,
+        "escape_probability": {
+          "exact": "7/8",
+          "decimal": 0.875
+        }
+      },
+      {
+        "n": 64,
+        "k": 8,
+        "m": 2,
+        "escape_probability": {
+          "exact": "55/72",
+          "decimal": 0.7638888888888888
+        }
+      },
+      {
+        "n": 64,
+        "k": 8,
+        "m": 4,
+        "escape_probability": {
+          "exact": "8745/15128",
+          "decimal": 0.5780671602326811
+        }
+      },
+      {
+        "n": 64,
+        "k": 8,
+        "m": 8,
+        "escape_probability": {
+          "exact": "157832675/491796152",
+          "decimal": 0.32093108975769297
+        }
+      },
+      {
+        "n": 64,
+        "k": 8,
+        "m": 16,
+        "escape_probability": {
+          "exact": "20963833/245898076",
+          "decimal": 0.0852541562789617
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "all_collected_solver_and_diagnostic_cost": {
+    "calls": 0,
+    "computed_usd": 0.0,
+    "cpu_seconds": 168.261276703,
+    "input_tokens": 0,
+    "mock_solver_runs": 0,
+    "output_tokens": 0,
+    "repeated_units": 62.35,
+    "restoration_seconds": 0.0025486059998911514,
+    "restoration_units": 2.0,
+    "solver_units": 272.95,
+    "test_seconds": 164.0181725909929,
+    "units": 283.35,
+    "verification_units": 8.4,
+    "wall_seconds": 181.00363095499915
+  },
+  "cluster_bootstrap_repetitions": 1000,
+  "cluster_bootstrap_seed": 269,
+  "collection_metadata": {
+    "backend": "realpilot/0.1.0",
+    "branch_count": 120,
+    "evaluator_cpu_seconds": 0.03696300999999999,
+    "evaluator_wall_seconds": 0.7384103189997404,
+    "host": {
+      "logical_cpus": 2,
+      "machine": "x86_64",
+      "python": "3.12.3",
+      "release": "6.18.44-fc-v1478",
+      "system": "Linux"
+    },
+    "hosted_inference": false,
+    "provider_calls": 0,
+    "sandbox": "bubblewrap 0.9.0",
+    "sealed_at_utc": "2026-12-10T23:27:07Z",
+    "summed_trial_wall_seconds": 235.13879862799968,
+    "supplementary_count": 20,
+    "synthetic": false,
+    "trial_count": 20
+  },
+  "cost_scope": "Count each initial, diagnostic and terminal receipt once. Evaluator/infrastructure overhead is outside these records.",
+  "error_penalty": 100,
+  "experiment_id": "eng-five-task",
+  "nonreturn_terminal_payoff": 0,
+  "observed_collection_fork_seconds": 0.004310489002364193,
+  "policy_evaluations": 180,
+  "reward": 100,
+  "synthetic": false,
+  "unique_repositories": 1,
+  "unique_tasks": 5,
+  "unique_trials": 20,
+  "units_to_utility": 1
+}

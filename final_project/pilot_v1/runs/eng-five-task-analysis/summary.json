@@ -1,0 +1,103 @@
+{
+  "collection_by_stage": {
+    "blind": {
+      "candidate_evaluations": 356,
+      "cpu_seconds": 8.6465,
+      "sandbox_launches": 40,
+      "units": 17.8,
+      "wall_seconds": 10.305
+    },
+    "diagnostic": {
+      "candidate_evaluations": 28,
+      "cpu_seconds": 0.8383,
+      "sandbox_launches": 28,
+      "units": 1.4,
+      "wall_seconds": 2.0149
+    },
+    "frontloaded_control": {
+      "candidate_evaluations": 1625,
+      "cpu_seconds": 50.4734,
+      "sandbox_launches": 80,
+      "units": 81.25,
+      "wall_seconds": 53.8389
+    },
+    "guided": {
+      "candidate_evaluations": 519,
+      "cpu_seconds": 11.6168,
+      "sandbox_launches": 40,
+      "units": 25.95,
+      "wall_seconds": 13.2343
+    },
+    "initial": {
+      "candidate_evaluations": 1529,
+      "cpu_seconds": 49.5028,
+      "sandbox_launches": 80,
+      "units": 76.45,
+      "wall_seconds": 52.9547
+    },
+    "larger_initial": {
+      "candidate_evaluations": 1869,
+      "cpu_seconds": 56.046,
+      "sandbox_launches": 80,
+      "units": 93.45,
+      "wall_seconds": 59.3633
+    },
+    "restart": {
+      "candidate_evaluations": 1326,
+      "cpu_seconds": 41.6111,
+      "sandbox_launches": 40,
+      "units": 68.3,
+      "wall_seconds": 43.1315
+    }
+  },
+  "collection_totals": {
+    "candidate_evaluations": 7252,
+    "cpu_seconds": 218.7349,
+    "sandbox_launches": 388,
+    "units": 364.6,
+    "wall_seconds": 234.8426
+  },
+  "correct_to_wrong": {
+    "blind": 0,
+    "guided": 0,
+    "larger_initial": 0,
+    "restart": 0
+  },
+  "diagnostic_failures": 8,
+  "diagnostic_failures_on_public_pass": 4,
+  "diagnostic_failures_on_wrong": 8,
+  "experiment_id": "eng-five-task",
+  "final_public_test_passed": 16,
+  "frontloaded_control": {
+    "correct": 16,
+    "correct_to_wrong": 0,
+    "recovered_of_initially_wrong": 4,
+    "task_weighted_units": 4.0625,
+    "task_weighted_utility": 55.9375
+  },
+  "initial_origin": {
+    "fallback": 20,
+    "primary": 0
+  },
+  "initially_correct": 12,
+  "initially_wrong": 8,
+  "loss": 100,
+  "plausible_but_wrong": 4,
+  "recovered_of_initially_wrong": {
+    "blind": 0,
+    "guided": 3,
+    "larger_initial": 0,
+    "restart": 0
+  },
+  "repositories": 1,
+  "reward": 100,
+  "tasks": 5,
+  "trials": 20,
+  "validated_rows": {
+    "branches": 120,
+    "diagnostics": 20,
+    "grades": 120,
+    "supplementary": 20,
+    "trials": 20
+  }
+}

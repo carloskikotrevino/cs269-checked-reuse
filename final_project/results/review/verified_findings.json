@@ -1,0 +1,102 @@
+{
+  "frozen_files": 90,
+  "controlled_correct_wrong_calls": {
+    "A/always_infer": [
+      240,
+      0,
+      242
+    ],
+    "A/exact_context_reuse": [
+      240,
+      0,
+      160
+    ],
+    "A/header_only_reuse": [
+      208,
+      32,
+      128
+    ],
+    "B/weak": [
+      80,
+      40,
+      40
+    ],
+    "B/spot": [
+      119,
+      1,
+      79
+    ]
+  },
+  "direct_source": {
+    "correct": 120,
+    "tasks": 120
+  },
+  "repaired_parser_additional_admissions": 247,
+  "fresh_wall_cpu_microseconds": {
+    "direct_source": [
+      9.9,
+      10.0
+    ],
+    "full_source": [
+      12.2,
+      12.0
+    ],
+    "spot": [
+      31.1,
+      31.0
+    ],
+    "weak": [
+      21.4,
+      21.0
+    ]
+  },
+  "sql_hosted": {
+    "inputs": 16,
+    "procedure_errors": 13,
+    "extracted_recoveries": 12,
+    "extra_correct_over_gated_search": 9
+  },
+  "brier": [
+    0.17574,
+    0.13888
+  ],
+  "v6_transfer_total_difference": -1824,
+  "v8_primary": {
+    "qwen_fable": {
+      "cascade": 75.45,
+      "oracle": 88.365,
+      "parts": [
+        1.915,
+        1.0,
+        8.5,
+        1.5,
+        0.0
+      ]
+    },
+    "flash_terra": {
+      "cascade": 76.47,
+      "oracle": 88.945,
+      "parts": [
+        1.475,
+        1.0,
+        9.25,
+        0.5,
+        0.25
+      ]
+    }
+  },
+  "v8_contest_transfers": [
+    [
+      "qwen_fable",
+      36,
+      0,
+      -0.4864864864864865
+    ],
+    [
+      "flash_terra",
+      0,
+      0,
+      0.0
+    ]
+  ]
+}

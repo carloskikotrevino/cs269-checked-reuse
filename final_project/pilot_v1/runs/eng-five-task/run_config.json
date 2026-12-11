@@ -1,0 +1,93 @@
+{
+  "backend": "realpilot/0.1.0",
+  "config": {
+    "budget_units": 20,
+    "caps_evaluations": {
+      "diagnostic": 3,
+      "fallback": 120,
+      "initial_verification": 2,
+      "larger_initial_extra": 85,
+      "primary": 40,
+      "repair": 80,
+      "repair_verification": 1,
+      "restart": 160,
+      "restart_verification": 2
+    },
+    "collection_seed": 269,
+    "draws": 4,
+    "environment_sha256": "da6ad9bfaa1c8e4b58969341ac1a3539e283bde1e94b06a9f3a78b3bdaeb61f9",
+    "experiment_id": "eng-five-task",
+    "hosted_inference": false,
+    "limits": {
+      "abstain": 0,
+      "blind": 4.05,
+      "deliver": 0,
+      "diagnostic": 0.15,
+      "guided": 4.05,
+      "initial": 8.1,
+      "larger_initial": 12.35,
+      "restart": 8.2
+    },
+    "loss": 100,
+    "maximum_tasks": 5,
+    "minimum_repositories": 1,
+    "new_provider_spending_authorized_usd": 0,
+    "operator_sets": {
+      "fallback": "S2",
+      "primary": "S1",
+      "repair": "S2",
+      "restart": "S2"
+    },
+    "per_case_seconds": 0.25,
+    "phase": "engineering rehearsal with zero-inference providers",
+    "protocol": "final-candidate-diagnosis-mechanical-1",
+    "reference_time_fraction": 0.2,
+    "reward": 100,
+    "seed_offsets": {
+      "fallback": 1,
+      "primary": 0,
+      "repair": 2,
+      "restart": 3
+    },
+    "selection_seed": 2691210,
+    "split": {
+      "diagnostic_fraction": 0.25,
+      "minimum_cases": 3,
+      "workflow_fraction": 0.25
+    },
+    "tool_permissions": [
+      "read_public_issue",
+      "read_public_tree",
+      "run_workflow_cases",
+      "edit_target_file"
+    ],
+    "top_lines": 3,
+    "unit": {
+      "evaluations_per_unit": 20,
+      "restoration_units": 0.1
+    },
+    "wall_seconds": {
+      "diagnose": 40,
+      "grade": 90,
+      "public_test": 40,
+      "repair": 150,
+      "solve": 300
+    },
+    "worker_code_sha256": "2cfb3cf80ecfbe607b79f524dab3f2c7404dc479f504cde05c2d09357a262f8c"
+  },
+  "host": {
+    "logical_cpus": 2,
+    "machine": "x86_64",
+    "python": "3.12.3",
+    "release": "6.18.44-fc-v1478",
+    "system": "Linux"
+  },
+  "sandbox": {
+    "backend": "bubblewrap",
+    "bwrap_path": "/usr/bin/bwrap",
+    "bwrap_version": "bubblewrap 0.9.0",
+    "reason": null,
+    "usable": true
+  },
+  "selection_frozen_at_utc": "2026-12-10T23:17:34Z"
+}

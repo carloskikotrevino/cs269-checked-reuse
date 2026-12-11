@@ -1,0 +1,5 @@
+policy,correct,accepted_incorrect,abstained,blocked,unrun,dispatches,http_responses,input_tokens,output_tokens,cache_read,cache_write_5m,cache_write_1h,charged_nusd,held_nusd,usage_unresolved,measured_seconds,checked_rows,restarts
+seed,0,0,0,0,0,2,2,879,125,0,0,0,3008000,0,0,13.9168,0,0
+always_infer,11,0,1,0,0,13,13,5730,920,0,0,0,20660000,0,0,26.4376,11,1
+exact_context_reuse,12,0,0,0,0,8,8,3528,501,0,0,0,12066000,0,0,15.4957,12,0
+header_only_reuse,11,1,0,0,0,5,5,2227,317,0,0,0,7624000,0,0,12.8422,14,2

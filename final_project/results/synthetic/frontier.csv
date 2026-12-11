@@ -1,0 +1,10 @@
+policy,pareto_status,mean_units,correct_rate_low,correct_rate_high,certain_dominators
+solve_test_escalate,efficient,2.8333333333333335,0.16666666666666666,0.16666666666666666,
+larger_initial,efficient,7.333333333333333,0.7916666666666666,0.8333333333333334,
+always_review_repair,dominated,7.333333333333333,0.4166666666666667,0.4166666666666667,larger_initial
+blind_retry,efficient,5.5,0.3333333333333333,0.3333333333333333,
+full_restart,dominated,8.458333333333334,0.625,0.625,larger_initial
+executable_failure_rule,efficient,3.0833333333333335,0.20833333333333334,0.20833333333333334,
+public_pass_or_abstain,efficient,2.8333333333333335,0.16666666666666666,0.16666666666666666,
+informed_blind,dominated,5.75,0.25,0.25,blind_retry|informed_guided
+informed_guided,dominated,5.75,0.3333333333333333,0.3333333333333333,blind_retry

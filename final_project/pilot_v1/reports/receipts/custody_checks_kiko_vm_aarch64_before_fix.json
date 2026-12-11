@@ -1,0 +1,127 @@
+{
+  "all_checks_passed": false,
+  "boundary_checks": {
+    "container_socket_absent": true,
+    "environment_not_inherited": true,
+    "grader_only_marker_unreadable": true,
+    "host_accounts_file_absent": true,
+    "host_home_and_keys_unreadable": false,
+    "inputs_and_worker_code_read_only": true,
+    "network_and_dns_blocked": true,
+    "only_own_request_in_task_dir": true,
+    "own_process_namespace": true,
+    "project_tree_invisible": true,
+    "scratch_is_writable": true,
+    "sibling_branch_input_unreadable": true,
+    "unprivileged_user": true,
+    "worker_started_in_sandbox": true
+  },
+  "boundary_evidence": {
+    "environment": [
+      "LANG",
+      "PATH",
+      "PWD"
+    ],
+    "network": {
+      "1.1.1.1:53": "BLOCKED:OSError",
+      "140.82.112.3:443": "BLOCKED:OSError",
+      "dns:github.com": "BLOCKED:gaierror",
+      "dns:huggingface.co": "BLOCKED:gaierror"
+    },
+    "sandbox": "bubblewrap bubblewrap 0.6.1",
+    "visible_root": [
+      "bin",
+      "dev",
+      "lib",
+      "opt",
+      "proc",
+      "sbin",
+      "sessions",
+      "task",
+      "tmp",
+      "usr",
+      "work"
+    ]
+  },
+  "datasets": {
+    "eng-five-task": {
+      "blind_requests": 20,
+      "blind_requests_without_diagnostic": 20,
+      "guided_requests": 20,
+      "guided_requests_with_diagnostic": 20,
+      "sandboxed_worker_receipts": 60,
+      "validated_rows": {
+        "branches": 120,
+        "diagnostics": 20,
+        "grades": 120,
+        "supplementary": 20,
+        "trials": 20
+      },
+      "worker_receipts": 60
+    },
+    "eng-one-task": {
+      "blind_requests": 1,
+      "blind_requests_without_diagnostic": 1,
+      "guided_requests": 1,
+      "guided_requests_with_diagnostic": 1,
+      "sandboxed_worker_receipts": 3,
+      "validated_rows": {
+        "branches": 6,
+        "diagnostics": 1,
+        "grades": 6,
+        "supplementary": 1,
+        "trials": 1
+      },
+      "worker_receipts": 3
+    }
+  },
+  "grading_controls": [
+    {
+      "base_tree_rebuilds_to_sealed_digest": true,
+      "no_git_history_in_public_tree": true,
+      "official_cases_graded": 5,
+      "reference_patch_passes": true,
+      "task_id": "quixbugs__next_palindrome",
+      "unchanged_base_fails": true
+    },
+    {
+      "base_tree_rebuilds_to_sealed_digest": true,
+      "no_git_history_in_public_tree": true,
+      "official_cases_graded": 6,
+      "reference_patch_passes": true,
+      "task_id": "quixbugs__sieve",
+      "unchanged_base_fails": true
+    },
+    {
+      "base_tree_rebuilds_to_sealed_digest": true,
+      "no_git_history_in_public_tree": true,
+      "official_cases_graded": 9,
+      "reference_patch_passes": true,
+      "task_id": "quixbugs__lcs_length",
+      "unchanged_base_fails": true
+    },
+    {
+      "base_tree_rebuilds_to_sealed_digest": true,
+      "no_git_history_in_public_tree": true,
+      "official_cases_graded": 7,
+      "reference_patch_passes": true,
+      "task_id": "quixbugs__bucketsort",
+      "unchanged_base_fails": true
+    },
+    {
+      "base_tree_rebuilds_to_sealed_digest": true,
+      "no_git_history_in_public_tree": true,
+      "official_cases_graded": 10,
+      "reference_patch_passes": true,
+      "task_id": "quixbugs__to_base",
+      "unchanged_base_fails": true
+    }
+  ],
+  "sandbox": {
+    "backend": "bubblewrap",
+    "bwrap_path": "/usr/bin/bwrap",
+    "bwrap_version": "bubblewrap 0.6.1",
+    "reason": null,
+    "usable": true
+  }
+}

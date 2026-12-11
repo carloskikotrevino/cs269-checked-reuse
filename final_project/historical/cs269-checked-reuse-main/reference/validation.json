@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "checks": [
+    "local/prefix distinction",
+    "root immutability",
+    "operation ledger and budget",
+    "one replay bound",
+    "deterministic-check repeatability",
+    "independent parser agreement",
+    "fallible H",
+    "runtime independent of offline reference functions",
+    "hard bounds zero through thirteen"
+  ]
+}

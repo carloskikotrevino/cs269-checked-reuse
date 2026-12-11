@@ -1,0 +1,14 @@
+{
+  "protocol": "final-candidate-diagnosis-engineering-1",
+  "phase": "engineering",
+  "maximum_tasks": 5,
+  "minimum_repositories": 2,
+  "seed": 2691210,
+  "new_provider_spending_authorized_usd": 0,
+  "networked_collection_enabled": false,
+  "initial_workflow": "freeze a solve, public test, escalate workflow before collection",
+  "required_branches": ["deliver", "blind", "guided", "restart", "abstain", "larger_initial"],
+  "cost_limits_before_real_dispatch": ["model_and_version", "max_model_turns", "max_input_and_output_tokens", "test_cpu_seconds", "wall_seconds", "peak_memory", "disk_bytes", "dollar_reservations", "whole_run_cap"],
+  "confirmation": "Keep reserved repository IDs and task IDs out of engineering and development.",
+  "advance_to_development_automatically": false
+}

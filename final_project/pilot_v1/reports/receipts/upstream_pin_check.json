@@ -1,0 +1,38 @@
+{
+  "checked_on": "2026-12-10",
+  "harness": "https://github.com/microsoft/SWE-bench-Live",
+  "revision": "f04ca5c17493fea076b3ae0eee7d21916c074bda",
+  "method": "Three text files fetched from raw.githubusercontent.com at the pinned revision and hashed. Expected digests were copied from experiments/benchmark/source_lock.json. No dataset shard, image or evaluator dependency was downloaded and the evaluator was not executed.",
+  "files": [
+    {
+      "file": "evaluation/README.md",
+      "bytes": 6477,
+      "sha256": "573b6883f6c7c9981ce0b3813435c55e6121e5e79df4d4629c0b7eae5d1fff0e",
+      "matches_source_lock": true
+    },
+    {
+      "file": "evaluation/evaluation.py",
+      "bytes": 18993,
+      "sha256": "3f354c780f6a22a34961c2042e48ae48cbabf19b3d148b93ace1e341d847b5e3",
+      "matches_source_lock": true
+    },
+    {
+      "file": "pyproject.toml",
+      "bytes": 1926,
+      "sha256": "238a8d26fb2338839e6490396088d3767723b30dfea6bee34e672aef1ca8fa2b",
+      "matches_source_lock": true
+    }
+  ],
+  "dataset_shard": {
+    "host": "huggingface.co",
+    "reachable_from_this_session": false,
+    "reason": "the session's network settings do not allow this host",
+    "bytes_expected": 14414296
+  },
+  "interface_facts_read_from_pinned_source": [
+    "A rollout may read only problem_statement and the task image.",
+    "Predictions are one JSON object keyed by instance ID with a model_patch string, passed as --patch_dir <file>.",
+    "results.json lists success_ids, failure_ids, incomplete_ids, error_ids and empty_patch_ids.",
+    "The evaluation guide estimates 4 CPUs and 16 GB RAM for one instance."
+  ]
+}

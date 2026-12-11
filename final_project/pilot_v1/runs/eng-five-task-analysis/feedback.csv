@@ -1,0 +1,4 @@
+signal,trials,matched_graded_pairs,blind_right_guided_wrong,blind_wrong_guided_right,task_weighted_guided_minus_blind_correct,task_weighted_guided_minus_blind_repair_units,net_if_both_inspect,net_vs_unchecked_blind
+all,20,20,0,3,0.15,0.4074999999999999,29.5925,29.5225
+failure,8,8,0,3,0.375,1.0187499999999998,73.98125,73.88125000000001
+no_failure,12,12,0,0,0,0.0,0.0,-0.05

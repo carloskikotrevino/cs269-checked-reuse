@@ -1,0 +1,210 @@
+{
+  "opening_sha256": "1f2504856e9a7a7aa5af5a7d5108593c6debf829fa119e236a4c85c791b0878c",
+  "closing_sha256": "dcf4c63df4f4c7efeffa2589cc26a7d712287ceb7a794d6376657059426fa0b8",
+  "opening": {
+    "authorized_nusd": 10000000000,
+    "admission_limit_nusd": 9500000000,
+    "charged_nusd": 3713160000,
+    "outstanding_nusd": 0,
+    "uncommitted_authorization_nusd": 6286840000,
+    "remaining_admission_nusd": 5786840000,
+    "attempts_used_or_possibly_dispatched": 1470,
+    "http_attempts_confirmed": 1470,
+    "attempt_limit": 1600
+  },
+  "closing": {
+    "authorized_nusd": 10000000000,
+    "admission_limit_nusd": 9500000000,
+    "charged_nusd": 3865642000,
+    "outstanding_nusd": 0,
+    "uncommitted_authorization_nusd": 6134358000,
+    "remaining_admission_nusd": 5634358000,
+    "attempts_used_or_possibly_dispatched": 1486,
+    "http_attempts_confirmed": 1486,
+    "attempt_limit": 1600
+  },
+  "authorization_usd": "5.00",
+  "enforced_ceiling_usd": "0.96",
+  "inputs": 16,
+  "charged_nusd": 152482000,
+  "input_tokens": 16786,
+  "output_tokens": 11891,
+  "rows": [
+    {
+      "input_id": "v4-batches-03",
+      "attempt_id": "v4/sql/b8db344e339c89abc2421e09070421d24dda8c4f8bab96be1cd50b712ba46101",
+      "receipt_sha256": "9553e81c17b118b197a4c06666eb38dc287bea92b6d1df8cb4b44e27012653f1",
+      "new_cost_nusd": 7808000,
+      "elapsed_seconds": 4.541719542001374,
+      "native_status": "invalid_output",
+      "stop_reasons": [
+        "end_turn"
+      ]
+    },
+    {
+      "input_id": "v4-rebates-01",
+      "attempt_id": "v4/sql/91c8d337425cd4fbd99c74918c82109dea8e3fb3ef2b4b7a5938d82416da518f",
+      "receipt_sha256": "14075ec6e1b7e8663b68993a482cde43214eaa59d95278119956be4ed3719311",
+      "new_cost_nusd": 9614000,
+      "elapsed_seconds": 6.02371466695331,
+      "native_status": "invalid_output",
+      "stop_reasons": [
+        "end_turn"
+      ]
+    },
+    {
+      "input_id": "v4-connections-03",
+      "attempt_id": "v4/sql/5d084d751e2703ff3d11e562ff2bdb2ba9064e27db4df994561c8fe07bedc407",
+      "receipt_sha256": "20227886a9bd992783d889c338b6202b1df380dffa4f7e03ba0e6067bc7f249e",
+      "new_cost_nusd": 10536000,
+      "elapsed_seconds": 5.964226124982815,
+      "native_status": "invalid_output",
+      "stop_reasons": [
+        "end_turn"
+      ]
+    },
+    {
+      "input_id": "v4-rebates-03",
+      "attempt_id": "v4/sql/f3b3a0c2348aec913e9adf6bf2b8c6648431aed48c00c43cc2b781ea97ac68a8",
+      "receipt_sha256": "62b9c0b0ec04fa82b3a76e7b37ef10867106a6b321559dec3cf53782c5b2a0ef",
+      "new_cost_nusd": 7630000,
+      "elapsed_seconds": 4.3056756659643725,
+      "native_status": "invalid_output",
+      "stop_reasons": [
+        "end_turn"
+      ]
+    },
+    {
+      "input_id": "v4-rebates-04",
+      "attempt_id": "v4/sql/6d73f0140f06ebd84454085d3549db9b95d9e8874a4c1aff03345aa6fd73982f",
+      "receipt_sha256": "4904c95eb3ceacf388ac8f96d72445a550f45624cbe1813e2a087a5bcaa92e74",
+      "new_cost_nusd": 13430000,
+      "elapsed_seconds": 8.272601000033319,
+      "native_status": "invalid_output",
+      "stop_reasons": [
+        "end_turn"
+      ]
+    },
+    {
+      "input_id": "v4-batches-04",
+      "attempt_id": "v4/sql/d17919f77cdf6a669bbcea17a8a304e18b7d831a1b74f429f8c65d86cafb7010",
+      "receipt_sha256": "0bc6bbf2c04c5f940d038fb455ee7be79ebd290798457ff72850fe22d413c078",
+      "new_cost_nusd": 8916000,
+      "elapsed_seconds": 5.415480082971044,
+      "native_status": "invalid_output",
+      "stop_reasons": [
+        "end_turn"
+      ]
+    },
+    {
+      "input_id": "v4-amendments-02",
+      "attempt_id": "v4/sql/adaddc2dfd8967b424066f5194f981543b007ac4d6de416b7f31213360ddc1dd",
+      "receipt_sha256": "7afcdf5ef8974c220c05bb2b6955337a84062f6c18780d5854ed0142c689c86e",
+      "new_cost_nusd": 8466000,
+      "elapsed_seconds": 4.931783709034789,
+      "native_status": "invalid_output",
+      "stop_reasons": [
+        "end_turn"
+      ]
+    },
+    {
+      "input_id": "v4-amendments-04",
+      "attempt_id": "v4/sql/d72ae5540c3b9e13acd995f7b00fb558658984fae906e5d20b17471f09ed3d6e",
+      "receipt_sha256": "d0d57c0b492b0815ab7a1bb7ffe291856f1a7be431f16b78a5ee5b2d17b0fbda",
+      "new_cost_nusd": 9030000,
+      "elapsed_seconds": 6.052242458041292,
+      "native_status": "invalid_output",
+      "stop_reasons": [
+        "end_turn"
+      ]
+    },
+    {
+      "input_id": "v4-amendments-01",
+      "attempt_id": "v4/sql/8e4812d9d05e8f289356f0e23968764eff3e311c6b3af56961991ccbdabf7ac3",
+      "receipt_sha256": "4d0dfd4bb66535eeace7e0c5b3cfba1ab8281705da4e38c1d6f20af4eac63108",
+      "new_cost_nusd": 9972000,
+      "elapsed_seconds": 6.270182500011288,
+      "native_status": "invalid_output",
+      "stop_reasons": [
+        "end_turn"
+      ]
+    },
+    {
+      "input_id": "v4-rebates-02",
+      "attempt_id": "v4/sql/7e560ca0099600933957a66149ece3ea0e0f4c7e6dc78e1e068855dba076508c",
+      "receipt_sha256": "936d4f1f9d4b341a04cad84e536dc3135831df1f0796bd1d46491ad58f3e89b9",
+      "new_cost_nusd": 7308000,
+      "elapsed_seconds": 4.277399457991123,
+      "native_status": "invalid_output",
+      "stop_reasons": [
+        "end_turn"
+      ]
+    },
+    {
+      "input_id": "v4-batches-01",
+      "attempt_id": "v4/sql/26080cc335fd5455f55e9afb40c7ca9bbad7ae3a5c46cc51aef5a1ca37bff090",
+      "receipt_sha256": "611570350a6625c740b17b084f33120435a2dd14d29a5bee6038e81f86fa858c",
+      "new_cost_nusd": 9568000,
+      "elapsed_seconds": 5.848842666018754,
+      "native_status": "invalid_output",
+      "stop_reasons": [
+        "end_turn"
+      ]
+    },
+    {
+      "input_id": "v4-connections-01",
+      "attempt_id": "v4/sql/c5db84499a97f48ea35674b4d14a6df3d941fd5d758b952bdc3793ad56ee8d05",
+      "receipt_sha256": "710ec9813cd1d385c10c7b825c0e64bb7d92509e6f3a8238983fb64f4edc68b9",
+      "new_cost_nusd": 12696000,
+      "elapsed_seconds": 8.271208207996096,
+      "native_status": "invalid_output",
+      "stop_reasons": [
+        "end_turn"
+      ]
+    },
+    {
+      "input_id": "v4-amendments-03",
+      "attempt_id": "v4/sql/fa3ad77304d8581c20ad91a738fd114377c25e94ebfe0656e036216c9e2f8c25",
+      "receipt_sha256": "b6cb825f611ced6d19d9c7db3ce42f75d75335e0a313a171ef34df37880e3135",
+      "new_cost_nusd": 10278000,
+      "elapsed_seconds": 5.374961833003908,
+      "native_status": "invalid_output",
+      "stop_reasons": [
+        "end_turn"
+      ]
+    },
+    {
+      "input_id": "v4-batches-02",
+      "attempt_id": "v4/sql/b94894946056457ddc1eb9b9d447aae415563484a84ec1b0ba8678539fc99ce7",
+      "receipt_sha256": "74881192bd3a907cc893b3b8cdce52b5a28f5f53c5f1e7e3203676fd7f86d4de",
+      "new_cost_nusd": 7010000,
+      "elapsed_seconds": 4.924557166988961,
+      "native_status": "invalid_output",
+      "stop_reasons": [
+        "end_turn"
+      ]
+    },
+    {
+      "input_id": "v4-connections-04",
+      "attempt_id": "v4/sql/4d3dc4617d332bb49748f207ca0d899e312f056a958564002a416877ee5215ac",
+      "receipt_sha256": "6b19dbdef39912fdb2c0d80fb7270d9521293f8152945ad2a923364f5371dcb5",
+      "new_cost_nusd": 10274000,
+      "elapsed_seconds": 6.31212845898699,
+      "native_status": "invalid_output",
+      "stop_reasons": [
+        "end_turn"
+      ]
+    },
+    {
+      "input_id": "v4-connections-02",
+      "attempt_id": "v4/sql/05b9489d029f1aebb851c74b7b475d1d0133298b0b83228af7bb043b3d755df7",
+      "receipt_sha256": "91b3a9789f30778418155ff8fb3a3080faddcc29c9659abe79982b509c95c4a1",
+      "new_cost_nusd": 9946000,
+      "elapsed_seconds": 5.831279625010211,
+      "native_status": "invalid_output",
+      "stop_reasons": [
+        "end_turn"
+      ]
+    }
+  ]
+}

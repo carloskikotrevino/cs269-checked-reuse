@@ -1,0 +1,28 @@
+{
+  "python": "3.12.3",
+  "python_supported": true,
+  "system": "Linux",
+  "release": "6.18.44-fc-v1478",
+  "architecture": "x86_64",
+  "logical_cpus": 2,
+  "memory": {
+    "total_bytes": 8413474816,
+    "available_bytes": 8043880448
+  },
+  "free_disk_bytes_on_pilot_volume": 64368369664,
+  "git": "git version 2.43.0",
+  "sandbox": {
+    "backend": "bubblewrap",
+    "bwrap_path": "/usr/bin/bwrap",
+    "bwrap_version": "bubblewrap 0.9.0",
+    "usable": true,
+    "reason": null
+  },
+  "docker_cli": "/usr/bin/docker",
+  "docker_daemon": null,
+  "docker_daemon_unavailable_reason": "failed to connect to the docker API at unix:///var/run/docker.sock; check if the path is correct and if the daemon is running: dial unix /var/run/docker.sock: connect: no such file or directory",
+  "native_x86_64_linux": true,
+  "hosted_inference_enabled": false,
+  "provider_spend_authorized_usd": 0,
+  "note": "Image architecture, image sizes and registry access still need a live check with Kiko's approval."
+}

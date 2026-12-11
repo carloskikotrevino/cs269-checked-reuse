@@ -1,0 +1,43 @@
+{
+  "all_collected_solver_and_diagnostic_cost": {
+    "calls": 0,
+    "computed_usd": 0.0,
+    "cpu_seconds": 0.774391,
+    "input_tokens": 0,
+    "mock_solver_runs": 119,
+    "output_tokens": 0,
+    "repeated_units": 59,
+    "restoration_seconds": 0.0008006240241229534,
+    "restoration_units": 20,
+    "solver_units": 450,
+    "test_seconds": 0.00014750042464584112,
+    "units": 551,
+    "verification_units": 81,
+    "wall_seconds": 0.8891489956295118
+  },
+  "cluster_bootstrap_repetitions": 1000,
+  "cluster_bootstrap_seed": 269,
+  "collection_metadata": {
+    "branch_count": 144,
+    "collection_cpu_seconds": 0.785056,
+    "collection_wall_seconds": 0.8991508330218494,
+    "end_to_end_wall_seconds": 0.9294155410025269,
+    "evaluator_cpu_seconds": 0.004362000000000001,
+    "evaluator_wall_seconds": 0.004361415980383754,
+    "provider_calls": 0,
+    "synthetic": true,
+    "trial_count": 24
+  },
+  "cost_scope": "Count each initial, diagnostic and terminal receipt once. Evaluator/infrastructure overhead is outside these records.",
+  "error_penalty": 100,
+  "experiment_id": "synthetic-paired-1",
+  "nonreturn_terminal_payoff": 0,
+  "observed_collection_fork_seconds": 0.001740252715535462,
+  "policy_evaluations": 216,
+  "reward": 100,
+  "synthetic": true,
+  "unique_repositories": 4,
+  "unique_tasks": 12,
+  "unique_trials": 24,
+  "units_to_utility": 1
+}

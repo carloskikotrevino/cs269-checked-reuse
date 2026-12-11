@@ -1,0 +1,28 @@
+{
+  "python": "3.12.16",
+  "python_supported": true,
+  "system": "Linux",
+  "release": "6.8.0-149-generic",
+  "architecture": "aarch64",
+  "logical_cpus": 4,
+  "memory": {
+    "total_bytes": 4160086016,
+    "available_bytes": 3833339904
+  },
+  "free_disk_bytes_on_pilot_volume": 3624669184,
+  "git": "git version 2.34.1",
+  "sandbox": {
+    "backend": "bubblewrap",
+    "bwrap_path": "/usr/bin/bwrap",
+    "bwrap_version": "bubblewrap 0.6.1",
+    "usable": true,
+    "reason": null
+  },
+  "docker_cli": null,
+  "docker_daemon": null,
+  "docker_daemon_unavailable_reason": "docker CLI not on PATH",
+  "native_x86_64_linux": false,
+  "hosted_inference_enabled": false,
+  "provider_spend_authorized_usd": 0,
+  "note": "Image architecture, image sizes and registry access still need a live check with Kiko's approval."
+}

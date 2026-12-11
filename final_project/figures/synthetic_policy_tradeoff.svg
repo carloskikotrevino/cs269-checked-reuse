@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="537" viewBox="0 0 920 537" role="img" aria-labelledby="title desc">
+<title id="title">Cost and correct deliveries by fixed policy</title>
+<desc id="desc">Each policy is one row. In the success panel a line between two points gives the identification interval from missing grades. The right panel gives mean per-task work.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#1a2731} .label{font-size:14px} .tick{font-size:12px;fill:#51616d}.heading{font-size:15px;font-weight:bold}</style>
+<rect width="100%" height="100%" fill="white"/>
+<text x="30" y="36" font-size="24" font-weight="bold">Synthetic policy replay</text>
+<text x="30" y="64" class="label" text-anchor="start">12 tasks in 4 repositories. Each task has equal weight.</text>
+<text x="30" y="105" class="heading" text-anchor="start">Deployment policy</text>
+<text x="350" y="105" class="heading" text-anchor="start">Correct deliveries per task</text>
+<text x="665" y="105" class="heading" text-anchor="start">Mean work units</text>
+<line x1="30" y1="161" x2="887" y2="161" stroke="#ebeff1" stroke-width="1"/>
+<text x="30" y="149" class="label" text-anchor="start">Original solve/test/escalate</text>
+<line x1="350" y1="144" x2="575" y2="144" stroke="#dce4e7" stroke-width="1"/>
+<line x1="665" y1="144" x2="850" y2="144" stroke="#dce4e7" stroke-width="1"/>
+<line x1="387.5" y1="144" x2="387.5" y2="144" stroke="#16634d" stroke-width="3"/>
+<circle cx="387.5" cy="144" r="4" fill="#16634d"/>
+<circle cx="723.2407407407408" cy="144" r="4" fill="#16634d"/>
+<text x="886" y="148" class="tick" text-anchor="end">2.83</text>
+<line x1="30" y1="196" x2="887" y2="196" stroke="#ebeff1" stroke-width="1"/>
+<text x="30" y="184" class="label" text-anchor="start">Larger initial allocation</text>
+<line x1="350" y1="179" x2="575" y2="179" stroke="#dce4e7" stroke-width="1"/>
+<line x1="665" y1="179" x2="850" y2="179" stroke="#dce4e7" stroke-width="1"/>
+<line x1="528.125" y1="179" x2="537.5" y2="179" stroke="#16634d" stroke-width="3"/>
+<circle cx="528.125" cy="179" r="4" fill="#16634d"/>
+<circle cx="537.5" cy="179" r="4" fill="#16634d"/>
+<circle cx="815.7407407407408" cy="179" r="4" fill="#16634d"/>
+<text x="886" y="183" class="tick" text-anchor="end">7.33</text>
+<line x1="30" y1="231" x2="887" y2="231" stroke="#ebeff1" stroke-width="1"/>
+<text x="30" y="219" class="label" text-anchor="start">Always review and repair</text>
+<line x1="350" y1="214" x2="575" y2="214" stroke="#dce4e7" stroke-width="1"/>
+<line x1="665" y1="214" x2="850" y2="214" stroke="#dce4e7" stroke-width="1"/>
+<line x1="443.75" y1="214" x2="443.75" y2="214" stroke="#68747a" stroke-width="3"/>
+<circle cx="443.75" cy="214" r="4" fill="#68747a"/>
+<circle cx="815.7407407407408" cy="214" r="4" fill="#68747a"/>
+<text x="886" y="218" class="tick" text-anchor="end">7.33</text>
+<line x1="30" y1="266" x2="887" y2="266" stroke="#ebeff1" stroke-width="1"/>
+<text x="30" y="254" class="label" text-anchor="start">Blind retry</text>
+<line x1="350" y1="249" x2="575" y2="249" stroke="#dce4e7" stroke-width="1"/>
+<line x1="665" y1="249" x2="850" y2="249" stroke="#dce4e7" stroke-width="1"/>
+<line x1="425.0" y1="249" x2="425.0" y2="249" stroke="#16634d" stroke-width="3"/>
+<circle cx="425.0" cy="249" r="4" fill="#16634d"/>
+<circle cx="778.0555555555555" cy="249" r="4" fill="#16634d"/>
+<text x="886" y="253" class="tick" text-anchor="end">5.50</text>
+<line x1="30" y1="301" x2="887" y2="301" stroke="#ebeff1" stroke-width="1"/>
+<text x="30" y="289" class="label" text-anchor="start">Full restart</text>
+<line x1="350" y1="284" x2="575" y2="284" stroke="#dce4e7" stroke-width="1"/>
+<line x1="665" y1="284" x2="850" y2="284" stroke="#dce4e7" stroke-width="1"/>
+<line x1="490.625" y1="284" x2="490.625" y2="284" stroke="#68747a" stroke-width="3"/>
+<circle cx="490.625" cy="284" r="4" fill="#68747a"/>
+<circle cx="838.8657407407408" cy="284" r="4" fill="#68747a"/>
+<text x="886" y="288" class="tick" text-anchor="end">8.46</text>
+<line x1="30" y1="336" x2="887" y2="336" stroke="#ebeff1" stroke-width="1"/>
+<text x="30" y="324" class="label" text-anchor="start">Existing failure rule</text>
+<line x1="350" y1="319" x2="575" y2="319" stroke="#dce4e7" stroke-width="1"/>
+<line x1="665" y1="319" x2="850" y2="319" stroke="#dce4e7" stroke-width="1"/>
+<line x1="396.875" y1="319" x2="396.875" y2="319" stroke="#16634d" stroke-width="3"/>
+<circle cx="396.875" cy="319" r="4" fill="#16634d"/>
+<circle cx="728.3796296296297" cy="319" r="4" fill="#16634d"/>
+<text x="886" y="323" class="tick" text-anchor="end">3.08</text>
+<line x1="30" y1="371" x2="887" y2="371" stroke="#ebeff1" stroke-width="1"/>
+<text x="30" y="359" class="label" text-anchor="start">Public pass or abstain</text>
+<line x1="350" y1="354" x2="575" y2="354" stroke="#dce4e7" stroke-width="1"/>
+<line x1="665" y1="354" x2="850" y2="354" stroke="#dce4e7" stroke-width="1"/>
+<line x1="387.5" y1="354" x2="387.5" y2="354" stroke="#16634d" stroke-width="3"/>
+<circle cx="387.5" cy="354" r="4" fill="#16634d"/>
+<circle cx="723.2407407407408" cy="354" r="4" fill="#16634d"/>
+<text x="886" y="358" class="tick" text-anchor="end">2.83</text>
+<line x1="30" y1="406" x2="887" y2="406" stroke="#ebeff1" stroke-width="1"/>
+<text x="30" y="394" class="label" text-anchor="start">Informed choice, blind repair</text>
+<line x1="350" y1="389" x2="575" y2="389" stroke="#dce4e7" stroke-width="1"/>
+<line x1="665" y1="389" x2="850" y2="389" stroke="#dce4e7" stroke-width="1"/>
+<line x1="406.25" y1="389" x2="406.25" y2="389" stroke="#68747a" stroke-width="3"/>
+<circle cx="406.25" cy="389" r="4" fill="#68747a"/>
+<circle cx="783.1944444444445" cy="389" r="4" fill="#68747a"/>
+<text x="886" y="393" class="tick" text-anchor="end">5.75</text>
+<line x1="30" y1="441" x2="887" y2="441" stroke="#ebeff1" stroke-width="1"/>
+<text x="30" y="429" class="label" text-anchor="start">Informed choice, guided repair</text>
+<line x1="350" y1="424" x2="575" y2="424" stroke="#dce4e7" stroke-width="1"/>
+<line x1="665" y1="424" x2="850" y2="424" stroke="#dce4e7" stroke-width="1"/>
+<line x1="425.0" y1="424" x2="425.0" y2="424" stroke="#68747a" stroke-width="3"/>
+<circle cx="425.0" cy="424" r="4" fill="#68747a"/>
+<circle cx="783.1944444444445" cy="424" r="4" fill="#68747a"/>
+<text x="886" y="428" class="tick" text-anchor="end">5.75</text>
+<text x="350.0" y="462" class="tick" text-anchor="middle">0%</text>
+<text x="406.25" y="462" class="tick" text-anchor="middle">25%</text>
+<text x="462.5" y="462" class="tick" text-anchor="middle">50%</text>
+<text x="518.75" y="462" class="tick" text-anchor="middle">75%</text>
+<text x="575.0" y="462" class="tick" text-anchor="middle">100%</text>
+<text x="665.0" y="462" class="tick" text-anchor="middle">0</text>
+<text x="757.5" y="462" class="tick" text-anchor="middle">4.5</text>
+<text x="850.0" y="462" class="tick" text-anchor="middle">9</text>
+<text x="30" y="501" class="tick" text-anchor="start">Green points are Pareto efficient. Gray points are dominated. A horizontal segment shows uncertainty from a missing grade.</text>
+</svg>

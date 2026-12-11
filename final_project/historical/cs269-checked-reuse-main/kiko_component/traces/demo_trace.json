@@ -1,0 +1,51 @@
+{
+  "about": "Public trace of run_checked on examples/input.json. The fast handwritten procedure P is rejected at stage 2, the original input is restored and the broader handwritten procedure H runs once. No evaluator labels are included: 'returned' means the required checks passed, not that the output is correct. P and H are handwritten diagnostic code, not model inference.",
+  "command": "python3 demo_trace.py",
+  "input": {
+    "invoices": [
+      {"row_id": "r1", "customer_id": " c1 ", "amount": "12.50", "format": "decimal"},
+      {"row_id": "r2", "customer_id": "C1", "amount": "(3.00)", "format": "accounting"},
+      {"row_id": "r3", "customer_id": "MISSING", "amount": "250", "format": "cents"}
+    ],
+    "customers": [
+      {"customer_id": "C1", "category": "Retail"}
+    ]
+  },
+  "config": {
+    "schedule": "immediate",
+    "checker": "weak",
+    "selected_rows": [],
+    "initial": "P",
+    "fallback": "H",
+    "max_operations": 13,
+    "max_restarts": 1
+  },
+  "events": [
+    {"event": "execute", "charged_operations": 1, "spent_operations": 1, "attempt": 0, "stage": 1, "implementation": "P"},
+    {"event": "verify", "charged_operations": 1, "spent_operations": 2, "attempt": 0, "scope": [1], "checker": "weak", "passed": true, "reason": "weak properties hold (not a proof of correctness)", "inspected_rows": 6, "audited_source_rows": 0},
+    {"event": "execute", "charged_operations": 1, "spent_operations": 3, "attempt": 0, "stage": 2, "implementation": "P"},
+    {"event": "verify", "charged_operations": 1, "spent_operations": 4, "attempt": 0, "scope": [2], "checker": "weak", "passed": false, "reason": "row count changed: received 3, candidate has 1", "inspected_rows": 4, "audited_source_rows": 0},
+    {"event": "restore_root", "charged_operations": 1, "spent_operations": 5, "attempt": 0, "cause": "check_rejected", "next_implementation": "H"},
+    {"event": "execute", "charged_operations": 1, "spent_operations": 6, "attempt": 1, "stage": 1, "implementation": "H"},
+    {"event": "verify", "charged_operations": 1, "spent_operations": 7, "attempt": 1, "scope": [1], "checker": "weak", "passed": true, "reason": "weak properties hold (not a proof of correctness)", "inspected_rows": 6, "audited_source_rows": 0},
+    {"event": "execute", "charged_operations": 1, "spent_operations": 8, "attempt": 1, "stage": 2, "implementation": "H"},
+    {"event": "verify", "charged_operations": 1, "spent_operations": 9, "attempt": 1, "scope": [2], "checker": "weak", "passed": true, "reason": "weak properties hold (not a proof of correctness)", "inspected_rows": 6, "audited_source_rows": 0},
+    {"event": "execute", "charged_operations": 1, "spent_operations": 10, "attempt": 1, "stage": 3, "implementation": "H"},
+    {"event": "verify", "charged_operations": 1, "spent_operations": 11, "attempt": 1, "scope": [3], "checker": "weak", "passed": true, "reason": "weak properties hold (not a proof of correctness)", "inspected_rows": 5, "audited_source_rows": 0},
+    {"event": "decision", "charged_operations": 0, "spent_operations": 11, "status": "returned", "stop_reason": "accepted", "reason": "H passed every required check; a pass is not a correctness label"}
+  ],
+  "status": "returned",
+  "stop_reason": "accepted",
+  "returned": {
+    "totals": {"Retail": 950, "UNMAPPED": 250},
+    "row_count": 3
+  },
+  "accounting": {"operations": 11, "max_operations": 13, "executions": 5, "failed_executions": 0, "replay_executions": 3, "elementary_checks": 5, "restores": 1, "inspected_rows": 27, "audited_source_rows": 0},
+  "artifacts": [
+    {"attempt": 0, "stage": 1, "implementation": "P", "received": [{"row_id": "r1", "customer_id": " c1 ", "amount": "12.50", "format": "decimal"}, {"row_id": "r2", "customer_id": "C1", "amount": "(3.00)", "format": "accounting"}, {"row_id": "r3", "customer_id": "MISSING", "amount": "250", "format": "cents"}], "output": [{"row_id": "r1", "customer_id": " c1 ", "cents": 1250}, {"row_id": "r2", "customer_id": "C1", "cents": 300}, {"row_id": "r3", "customer_id": "MISSING", "cents": 25000}]},
+    {"attempt": 0, "stage": 2, "implementation": "P", "received": [{"row_id": "r1", "customer_id": " c1 ", "cents": 1250}, {"row_id": "r2", "customer_id": "C1", "cents": 300}, {"row_id": "r3", "customer_id": "MISSING", "cents": 25000}], "output": [{"row_id": "r2", "customer_id": "C1", "cents": 300, "category": "Retail"}]},
+    {"attempt": 1, "stage": 1, "implementation": "H", "received": [{"row_id": "r1", "customer_id": " c1 ", "amount": "12.50", "format": "decimal"}, {"row_id": "r2", "customer_id": "C1", "amount": "(3.00)", "format": "accounting"}, {"row_id": "r3", "customer_id": "MISSING", "amount": "250", "format": "cents"}], "output": [{"row_id": "r1", "customer_id": " c1 ", "cents": 1250}, {"row_id": "r2", "customer_id": "C1", "cents": -300}, {"row_id": "r3", "customer_id": "MISSING", "cents": 250}]},
+    {"attempt": 1, "stage": 2, "implementation": "H", "received": [{"row_id": "r1", "customer_id": " c1 ", "cents": 1250}, {"row_id": "r2", "customer_id": "C1", "cents": -300}, {"row_id": "r3", "customer_id": "MISSING", "cents": 250}], "output": [{"row_id": "r1", "customer_id": " c1 ", "cents": 1250, "category": "Retail"}, {"row_id": "r2", "customer_id": "C1", "cents": -300, "category": "Retail"}, {"row_id": "r3", "customer_id": "MISSING", "cents": 250, "category": "UNMAPPED"}]},
+    {"attempt": 1, "stage": 3, "implementation": "H", "received": [{"row_id": "r1", "customer_id": " c1 ", "cents": 1250, "category": "Retail"}, {"row_id": "r2", "customer_id": "C1", "cents": -300, "category": "Retail"}, {"row_id": "r3", "customer_id": "MISSING", "cents": 250, "category": "UNMAPPED"}], "output": {"totals": {"Retail": 950, "UNMAPPED": 250}, "row_count": 3}}
+  ]
+}

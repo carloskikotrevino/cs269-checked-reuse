@@ -1,0 +1,28 @@
+{
+  "invoices": [
+    {
+      "row_id": "r1",
+      "customer_id": " c1 ",
+      "amount": "12.50",
+      "format": "decimal"
+    },
+    {
+      "row_id": "r2",
+      "customer_id": "C1",
+      "amount": "(3.00)",
+      "format": "accounting"
+    },
+    {
+      "row_id": "r3",
+      "customer_id": "MISSING",
+      "amount": "250",
+      "format": "cents"
+    }
+  ],
+  "customers": [
+    {
+      "customer_id": "C1",
+      "category": "Retail"
+    }
+  ]
+}
