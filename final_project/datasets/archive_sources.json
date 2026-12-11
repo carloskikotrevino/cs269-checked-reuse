@@ -1,0 +1,140 @@
+[
+  {
+    "id": "lcb-p",
+    "url": "https://raw.githubusercontent.com/LiveCodeBench/submissions/6ca212e9c2039373f6e5069d37ffa9db66e23736/Qwen2.5-Coder-Ins-7B/Scenario.codegeneration_10_0.2_eval_all.json",
+    "bytes": 10858879,
+    "sha256": "586707158f8d1648964f54f0290dc42c94806b12684ea03b537202008170c992"
+  },
+  {
+    "id": "lcb-t",
+    "url": "https://raw.githubusercontent.com/LiveCodeBench/submissions/6ca212e9c2039373f6e5069d37ffa9db66e23736/GPT-4O-2024-05-13/Scenario.codegeneration_10_0.2_eval_all.json",
+    "bytes": 17904865,
+    "sha256": "072871af75fcb2b00efad273372f7f701363576f1e2cd2f57dc19c97b3f2d362"
+  },
+  {
+    "id": "lcb-gemini_pro",
+    "url": "https://raw.githubusercontent.com/LiveCodeBench/submissions/6ca212e9c2039373f6e5069d37ffa9db66e23736/Gemini-2.5-Pro-06-05/Scenario.codegeneration_1_0.2_eval_all.json",
+    "bytes": 13420908,
+    "sha256": "19be5460eda197621738c871cd496d79b1d1fa3c653a5a7742fd4985abfd2d39"
+  },
+  {
+    "id": "lcb-flash",
+    "url": "https://raw.githubusercontent.com/LiveCodeBench/submissions/6ca212e9c2039373f6e5069d37ffa9db66e23736/Gemini-2.5-Flash-05-20/Scenario.codegeneration_1_0.2_eval_all.json",
+    "bytes": 16026288,
+    "sha256": "75957e8b682cf4bf75f4b24953038f7e374c0f9c592d8f7577117d7ea060057c"
+  },
+  {
+    "id": "lcb-opus",
+    "url": "https://raw.githubusercontent.com/LiveCodeBench/submissions/6ca212e9c2039373f6e5069d37ffa9db66e23736/Claude-Opus-4/Scenario.codegeneration_1_0.2_eval_all.json",
+    "bytes": 5707347,
+    "sha256": "a75e46288b0457ebd2ce7fee3f06d69fdeda4b00742defe3b13c46887892db91"
+  },
+  {
+    "id": "gvs-first-p",
+    "url": "https://raw.githubusercontent.com/slee-persis/GVS5H/40ec3d29a809e0c0a64a4f360fae3085d8f2464f/runs/firstparty-128k-reasoning-on-5pass/results/q38_single_p1.cap128k.patched.json",
+    "bytes": 271935,
+    "sha256": "604f5e354bc7c49e0762d76cd9e6d6ec40b216b2ba8c3186bc28dff87843c3fc"
+  },
+  {
+    "id": "gvs-first-t",
+    "url": "https://raw.githubusercontent.com/slee-persis/GVS5H/40ec3d29a809e0c0a64a4f360fae3085d8f2464f/runs/fable5-128k-reasoning-on-5pass/results/fable5_single_p1.patched.json",
+    "bytes": 211541,
+    "sha256": "28a29594ee7db1eccfee1d01cca98eeae541f0e7cd121b68c8f9f469bca9d8b6"
+  },
+  {
+    "id": "fable_p2",
+    "url": "https://raw.githubusercontent.com/slee-persis/GVS5H/40ec3d29a809e0c0a64a4f360fae3085d8f2464f/runs/fable5-128k-reasoning-on-5pass/results/fable5_single_p2.patched.json",
+    "bytes": 202535,
+    "sha256": "00dd684f973e6f022c04514c1a7ab6c0fa6eb3c811da242e646ca1e84f007a6b"
+  },
+  {
+    "id": "fable_p3",
+    "url": "https://raw.githubusercontent.com/slee-persis/GVS5H/40ec3d29a809e0c0a64a4f360fae3085d8f2464f/runs/fable5-128k-reasoning-on-5pass/results/fable5_single_p3.patched.json",
+    "bytes": 202283,
+    "sha256": "082eb7dc597d6bb24d7bb5aac097007170ad722c6de782f8302091eebbd11254"
+  },
+  {
+    "id": "fable_p4",
+    "url": "https://raw.githubusercontent.com/slee-persis/GVS5H/40ec3d29a809e0c0a64a4f360fae3085d8f2464f/runs/fable5-128k-reasoning-on-5pass/results/fable5_single_p4.patched.json",
+    "bytes": 211566,
+    "sha256": "82f71c87b0e977d49895118d71b2ed51f0312623fae946d4a6ff033403de87cb"
+  },
+  {
+    "id": "fable_p5",
+    "url": "https://raw.githubusercontent.com/slee-persis/GVS5H/40ec3d29a809e0c0a64a4f360fae3085d8f2464f/runs/fable5-128k-reasoning-on-5pass/results/fable5_single_p5.patched.json",
+    "bytes": 211471,
+    "sha256": "9bc5a3ff343eda158be0c50ec0bdc7b4e0cd4aa80cde0255a34a1cf58ad9d43e"
+  },
+  {
+    "id": "flash_p2",
+    "url": "https://raw.githubusercontent.com/slee-persis/GVS5H/40ec3d29a809e0c0a64a4f360fae3085d8f2464f/runs/q38-fn-5pass/results/q38_fn_single_p2.patched.json",
+    "bytes": 384178,
+    "sha256": "df7782f1fe37dfac5a05fffc24ff6bfb6b498e192241617bf86175ca5c3723b4"
+  },
+  {
+    "id": "flash_p3",
+    "url": "https://raw.githubusercontent.com/slee-persis/GVS5H/40ec3d29a809e0c0a64a4f360fae3085d8f2464f/runs/q38-fn-5pass/results/q38_fn_single_p3.patched.json",
+    "bytes": 291370,
+    "sha256": "47ef94135ca87b960b26456c3ee1289ebe46044b2a768f2b81cd6754f1fab2a6"
+  },
+  {
+    "id": "flash_p4",
+    "url": "https://raw.githubusercontent.com/slee-persis/GVS5H/40ec3d29a809e0c0a64a4f360fae3085d8f2464f/runs/q38-fn-5pass/results/q38_fn_single_p4.patched.json",
+    "bytes": 322221,
+    "sha256": "45aa83368954d36402f1b337e174ea81568a40a4b7f46a6e230183370995990f"
+  },
+  {
+    "id": "flash_p5",
+    "url": "https://raw.githubusercontent.com/slee-persis/GVS5H/40ec3d29a809e0c0a64a4f360fae3085d8f2464f/runs/q38-fn-5pass/results/q38_fn_single_p5.patched.json",
+    "bytes": 405505,
+    "sha256": "3189022989efd9b2ade0e9188ea20d4d955c843663ac64da70afd77508f73865"
+  },
+  {
+    "id": "qwen_p2",
+    "url": "https://raw.githubusercontent.com/slee-persis/GVS5H/40ec3d29a809e0c0a64a4f360fae3085d8f2464f/runs/firstparty-128k-reasoning-on-5pass/results/q38_single_p2.cap128k.patched.json",
+    "bytes": 280654,
+    "sha256": "b998772e7b07b35f6843858a100531439da66cffb4be088f484a630aae630cf1"
+  },
+  {
+    "id": "qwen_p3",
+    "url": "https://raw.githubusercontent.com/slee-persis/GVS5H/40ec3d29a809e0c0a64a4f360fae3085d8f2464f/runs/firstparty-128k-reasoning-on-5pass/results/q38_single_p3.cap128k.patched.json",
+    "bytes": 362300,
+    "sha256": "f7d6b76e8e9ef8b65e10d293f52a41bbe0ab5e8dc15dc1c350c1349930cb6c45"
+  },
+  {
+    "id": "qwen_p4",
+    "url": "https://raw.githubusercontent.com/slee-persis/GVS5H/40ec3d29a809e0c0a64a4f360fae3085d8f2464f/runs/firstparty-128k-reasoning-on-5pass/results/q38_single_p4.cap128k.patched.json",
+    "bytes": 351988,
+    "sha256": "b6113e6b4cc5d5e66bc160220d063f24d1cb73ef8361954253143dd2197c816c"
+  },
+  {
+    "id": "qwen_p5",
+    "url": "https://raw.githubusercontent.com/slee-persis/GVS5H/40ec3d29a809e0c0a64a4f360fae3085d8f2464f/runs/firstparty-128k-reasoning-on-5pass/results/q38_single_p5.cap128k.patched.json",
+    "bytes": 351356,
+    "sha256": "b272f22f7ad21bbd9ca1b3404e8f4d903416b9941695d087d26526f270bdcbad"
+  },
+  {
+    "id": "terra_p2",
+    "url": "https://raw.githubusercontent.com/slee-persis/GVS5H/40ec3d29a809e0c0a64a4f360fae3085d8f2464f/runs/firstparty-128k-reasoning-on-5pass/results/terra_single_p2.patched.json",
+    "bytes": 220389,
+    "sha256": "fb6870a4bbe6f4d89ddb4eb5153a3a82818a76380eac37391b223f2a4c8cd0d7"
+  },
+  {
+    "id": "terra_p3",
+    "url": "https://raw.githubusercontent.com/slee-persis/GVS5H/40ec3d29a809e0c0a64a4f360fae3085d8f2464f/runs/firstparty-128k-reasoning-on-5pass/results/terra_single_p3.patched.json",
+    "bytes": 227304,
+    "sha256": "6be1c85d620c5123071d809d47dd6c9a8de7ac46cde189e6edb2919d090a96bc"
+  },
+  {
+    "id": "terra_p4",
+    "url": "https://raw.githubusercontent.com/slee-persis/GVS5H/40ec3d29a809e0c0a64a4f360fae3085d8f2464f/runs/firstparty-128k-reasoning-on-5pass/results/terra_single_p4.patched.json",
+    "bytes": 218282,
+    "sha256": "da30dda07a9c5b13863df2daea5615447771b47654c759d9d14d0261904533b8"
+  },
+  {
+    "id": "terra_p5",
+    "url": "https://raw.githubusercontent.com/slee-persis/GVS5H/40ec3d29a809e0c0a64a4f360fae3085d8f2464f/runs/firstparty-128k-reasoning-on-5pass/results/terra_single_p5.patched.json",
+    "bytes": 232677,
+    "sha256": "c30ce22f63e6af117877cb57ac62fd0edebbd43c6742655eea751f4118f9ed31"
+  }
+]

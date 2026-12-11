@@ -1,0 +1,238 @@
+{
+  "status": "passed",
+  "roc_counterexample": {
+    "A": {
+      "p": {
+        "exact": "4/5",
+        "decimal": 0.8
+      },
+      "t": {
+        "exact": "43/50",
+        "decimal": 0.86
+      },
+      "reject": {
+        "exact": "4/25",
+        "decimal": 0.16
+      },
+      "detection": {
+        "exact": "2/5",
+        "decimal": 0.4
+      },
+      "false_rejection": {
+        "exact": "1/10",
+        "decimal": 0.1
+      },
+      "t_given_reject": {
+        "exact": "1",
+        "decimal": 1.0
+      },
+      "actions_reject_pass": [
+        "recover",
+        "return"
+      ],
+      "optimal_checked_utility": {
+        "exact": "354/5",
+        "decimal": 70.8
+      }
+    },
+    "B": {
+      "p": {
+        "exact": "4/5",
+        "decimal": 0.8
+      },
+      "t": {
+        "exact": "43/50",
+        "decimal": 0.86
+      },
+      "reject": {
+        "exact": "4/25",
+        "decimal": 0.16
+      },
+      "detection": {
+        "exact": "3/5",
+        "decimal": 0.6
+      },
+      "false_rejection": {
+        "exact": "1/20",
+        "decimal": 0.05
+      },
+      "t_given_reject": {
+        "exact": "1/8",
+        "decimal": 0.125
+      },
+      "actions_reject_pass": [
+        "abstain",
+        "return"
+      ],
+      "optimal_checked_utility": {
+        "exact": "66",
+        "decimal": 66.0
+      }
+    }
+  },
+  "binary_fixed_joint_bounds": {
+    "hmin": {
+      "exact": "2/25",
+      "decimal": 0.08
+    },
+    "hmax": {
+      "exact": "9/50",
+      "decimal": 0.18
+    },
+    "lower": {
+      "exact": "66",
+      "decimal": 66.0
+    },
+    "upper": {
+      "exact": "1896/25",
+      "decimal": 75.84
+    },
+    "direct": {
+      "exact": "70",
+      "decimal": 70.0
+    },
+    "h_low": {
+      "exact": "9/100",
+      "decimal": 0.09
+    },
+    "h_high": {
+      "exact": "81/500",
+      "decimal": 0.162
+    },
+    "utility_low": {
+      "exact": "1704/25",
+      "decimal": 68.16
+    },
+    "utility_high": {
+      "exact": "1806/25",
+      "decimal": 72.24
+    }
+  },
+  "garbling_grid_checks": 1001,
+  "exact_policy_subset_checks": 1200,
+  "independent_lp_checks": 300,
+  "max_lp_error": 1.5987211554602254e-14,
+  "selective_example": {
+    "m": [
+      [
+        {
+          "exact": "0",
+          "decimal": 0.0
+        },
+        {
+          "exact": "11/39",
+          "decimal": 0.28205128205128205
+        },
+        {
+          "exact": "0",
+          "decimal": 0.0
+        },
+        {
+          "exact": "8/39",
+          "decimal": 0.20512820512820512
+        }
+      ],
+      [
+        {
+          "exact": "8/39",
+          "decimal": 0.20512820512820512
+        },
+        {
+          "exact": "5/39",
+          "decimal": 0.1282051282051282
+        },
+        {
+          "exact": "7/39",
+          "decimal": 0.1794871794871795
+        },
+        {
+          "exact": "0",
+          "decimal": 0.0
+        }
+      ]
+    ],
+    "fi": [
+      {
+        "exact": "16/39",
+        "decimal": 0.41025641025641024
+      },
+      {
+        "exact": "2/13",
+        "decimal": 0.15384615384615385
+      }
+    ],
+    "v": {
+      "exact": "74",
+      "decimal": 74.0
+    },
+    "ell": {
+      "exact": "72",
+      "decimal": 72.0
+    },
+    "costs": [
+      {
+        "exact": "4",
+        "decimal": 4.0
+      },
+      {
+        "exact": "2",
+        "decimal": 2.0
+      },
+      {
+        "exact": "33",
+        "decimal": 33.0
+      },
+      {
+        "exact": "0",
+        "decimal": 0.0
+      }
+    ],
+    "sunk": {
+      "exact": "2",
+      "decimal": 2.0
+    },
+    "allowed": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "result": {
+      "lower": {
+        "exact": "536/13",
+        "decimal": 41.23076923076923
+      },
+      "upper": {
+        "exact": "2338/39",
+        "decimal": 59.94871794871795
+      },
+      "fallback_obs": [
+        1,
+        3
+      ],
+      "baseline": {
+        "exact": "344/13",
+        "decimal": 26.46153846153846
+      },
+      "k": [
+        {
+          "exact": "200/949",
+          "decimal": 0.2107481559536354
+        },
+        {
+          "exact": "592/2847",
+          "decimal": 0.20793818054092025
+        },
+        {
+          "exact": "1253/5694",
+          "decimal": 0.2200561995082543
+        },
+        {
+          "exact": "96/949",
+          "decimal": 0.101159114857745
+        }
+      ]
+    }
+  },
+  "qualification": "All constructed examples and randomized summary laws are mathematical fixtures, not live LLM evidence."
+}

@@ -1,0 +1,17 @@
+group,value,action,trials,distinct_tasks,distinct_repositories,graded,correct,pooled_success_among_graded,initial_wrong,successful_recoveries,unknown_recovery_grades,recovery_rate_lower,recovery_rate_upper,initial_correct,correct_to_wrong,observed_regression_rate,operational_failures
+all,all,blind,1,1,1,1,0,0.0,1,0,0,0.0,0.0,0,0,,0
+all,all,guided,1,1,1,1,0,0.0,1,0,0,0.0,0.0,0,0,,0
+all,all,larger_initial,1,1,1,1,0,0.0,1,0,0,0.0,0.0,0,0,,0
+all,all,restart,1,1,1,1,0,0.0,1,0,0,0.0,0.0,0,0,,0
+initial_origin,fallback,blind,1,1,1,1,0,0.0,1,0,0,0.0,0.0,0,0,,0
+initial_origin,fallback,guided,1,1,1,1,0,0.0,1,0,0,0.0,0.0,0,0,,0
+initial_origin,fallback,larger_initial,1,1,1,1,0,0.0,1,0,0,0.0,0.0,0,0,,0
+initial_origin,fallback,restart,1,1,1,1,0,0.0,1,0,0,0.0,0.0,0,0,,0
+origin_and_signal,fallback/failure,blind,1,1,1,1,0,0.0,1,0,0,0.0,0.0,0,0,,0
+origin_and_signal,fallback/failure,guided,1,1,1,1,0,0.0,1,0,0,0.0,0.0,0,0,,0
+origin_and_signal,fallback/failure,larger_initial,1,1,1,1,0,0.0,1,0,0,0.0,0.0,0,0,,0
+origin_and_signal,fallback/failure,restart,1,1,1,1,0,0.0,1,0,0,0.0,0.0,0,0,,0
+signal,failure,blind,1,1,1,1,0,0.0,1,0,0,0.0,0.0,0,0,,0
+signal,failure,guided,1,1,1,1,0,0.0,1,0,0,0.0,0.0,0,0,,0
+signal,failure,larger_initial,1,1,1,1,0,0.0,1,0,0,0.0,0.0,0,0,,0
+signal,failure,restart,1,1,1,1,0,0.0,1,0,0,0.0,0.0,0,0,,0

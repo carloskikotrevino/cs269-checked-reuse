@@ -1,0 +1,27 @@
+{
+  "checked_on": "2026-12-10",
+  "harness": {
+    "git_url": "https://github.com/microsoft/SWE-bench-Live.git",
+    "revision": "f04ca5c17493fea076b3ae0eee7d21916c074bda",
+    "launch_gitlink": "c4b623d930f3728e5338664bb634021b98492cbf",
+    "license": "MIT",
+    "file_sha256": {
+      "evaluation/README.md": "573b6883f6c7c9981ce0b3813435c55e6121e5e79df4d4629c0b7eae5d1fff0e",
+      "evaluation/evaluation.py": "3f354c780f6a22a34961c2042e48ae48cbabf19b3d148b93ace1e341d847b5e3",
+      "pyproject.toml": "238a8d26fb2338839e6490396088d3767723b30dfea6bee34e672aef1ca8fa2b"
+    }
+  },
+  "dataset": {
+    "id": "SWE-bench-Live/SWE-bench-Live",
+    "revision": "babb27e45e072219195db7a744bbf0d3c1a36e56",
+    "dataset_card_license": "mit",
+    "language_track": "Python",
+    "suggested_engineering_split": "lite",
+    "rows_in_lite": 300,
+    "card_sha256": "77f4e1f9d636b2083f486c15e0e4aa1dc4dc0f220d6bc0b58b7497b2b7cd7318",
+    "file": "data/lite-00000-of-00001.parquet",
+    "bytes": 14414296,
+    "sha256": "a6375fbe7a55cb9630b6c3ceee980d504b9dac9351bd35f5c62cb965ac396ebc"
+  },
+  "coverage": "Repository metadata and selected upstream text files inspected. Parquet integrity is the publisher's LFS object hash. No shard or container image was downloaded, no real task selected and no upstream evaluator executed for this handoff."
+}

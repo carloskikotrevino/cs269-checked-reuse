@@ -1,0 +1,6 @@
+ridge,baseline,observation,delta,n,total
+P,P,first,0,4,0
+P,P,suite,-2,70,-140
+abstain,P,suite,-102,3,-306
+abstain,T,first,-86,20,-1720
+abstain,T,first,114,3,342

@@ -1,0 +1,8 @@
+trial_id,task_id,stage,units,candidate_evaluations,sandbox_launches,cpu_seconds,wall_seconds,test_seconds,restoration_seconds
+eng-one-task.quixbugs__next_palindrome.0,quixbugs__next_palindrome,initial,8.1,162,4,3.7024,3.8742,3.5649,0.0
+eng-one-task.quixbugs__next_palindrome.0,quixbugs__next_palindrome,diagnostic,0.1,2,2,0.0559,0.1343,0.0514,0.0
+eng-one-task.quixbugs__next_palindrome.0,quixbugs__next_palindrome,blind,4.05,81,2,1.8148,1.8907,1.7487,0.0
+eng-one-task.quixbugs__next_palindrome.0,quixbugs__next_palindrome,guided,4.05,81,2,1.7754,1.8679,1.7221,0.0
+eng-one-task.quixbugs__next_palindrome.0,quixbugs__next_palindrome,restart,8.15,161,2,3.5248,3.589,3.4283,0.00017
+eng-one-task.quixbugs__next_palindrome.0,quixbugs__next_palindrome,larger_initial,12.35,247,4,5.1747,5.3006,5.0157,0.0
+eng-one-task.quixbugs__next_palindrome.0,quixbugs__next_palindrome,frontloaded_control,8.1,162,4,3.5286,3.6398,3.4094,0.0

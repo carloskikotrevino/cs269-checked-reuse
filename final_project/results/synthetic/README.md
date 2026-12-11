@@ -1,0 +1,7 @@
+# Synthetic paired replay
+
+The adjacent CSV and JSON data products come from the deterministic authored mock in [the specimen](../../examples/synthetic/). This is a worked software demonstration with 24 trials on 12 tasks in four artificial repositories. The original workflow escalates on some tasks, so the measured unit includes final fallback candidates. There were 216 policy evaluations across nine fixed choices.
+
+Among 20 initially wrong answers, blind repair succeeds on five and guided repair on seven. Both operations also turn one of the four initially correct candidates into a wrong delivered answer. This is a pooled conditional count under the recorded budgets. In the separate matched intervention analysis there are 21 jointly affordable trials with a completed diagnostic. Two graded pairs change from wrong under blind repair to correct with feedback. Two of the 21 have technical nonreturns. The `larger_initial` arm includes one completed output whose evaluator was unavailable. Its utility and correct-delivery rate retain an interval.
+
+The synthetic collection incurred 551 stipulated work units and zero hosted calls. This aggregate describes the initial workers, one diagnostic per eligible trial, and all branch executions across the full collection. Deployment replay charges only the stages that policy chose and could afford. Timings are actual local observations and vary by run. All scientific conclusions require prospective real data. [Data dictionary, estimands, and instructions](../../ANIK_KIKO_INTERFACE.md)

@@ -1,0 +1,23 @@
+test_blind_input_is_public_and_independent_of_the_diagnostic (test_pipeline.PipelineTests.test_blind_input_is_public_and_independent_of_the_diagnostic) ... ok
+test_both_routes_and_real_grades (test_pipeline.PipelineTests.test_both_routes_and_real_grades) ... ok
+test_collection_code_holds_no_grading_path (test_pipeline.PipelineTests.test_collection_code_holds_no_grading_path) ... ok
+test_complete_grid_validates_and_scores_with_the_paired_analysis (test_pipeline.PipelineTests.test_complete_grid_validates_and_scores_with_the_paired_analysis) ... ok
+test_matching_rules_and_tampering_are_rejected (test_pipeline.PipelineTests.test_matching_rules_and_tampering_are_rejected) ... ok
+test_path_budget_paid_failures_and_invalid_output (test_pipeline.PipelineTests.test_path_budget_paid_failures_and_invalid_output) ... ok
+test_restoration_reproduces_checkpoint_bytes_and_artifacts (test_pipeline.PipelineTests.test_restoration_reproduces_checkpoint_bytes_and_artifacts) ... ok
+test_bounded_execution_of_a_non_terminating_candidate (test_pipeline.SandboxTests.test_bounded_execution_of_a_non_terminating_candidate) ... ok
+test_worker_cannot_reach_private_marker_sibling_network_or_environment (test_pipeline.SandboxTests.test_worker_cannot_reach_private_marker_sibling_network_or_environment) ... ok
+test_grade_mapping_keeps_unknown_grades_unknown (test_units.BenchmarkIntakeTests.test_grade_mapping_keeps_unknown_grades_unknown) ... ok
+test_projection_feeds_the_original_freezer (test_units.BenchmarkIntakeTests.test_projection_feeds_the_original_freezer) ... ok
+test_projection_is_public_only_and_screens_security (test_units.BenchmarkIntakeTests.test_projection_is_public_only_and_screens_security) ... ok
+test_reservations_caps_and_unreported_usage (test_units.LedgerTests.test_reservations_caps_and_unreported_usage) ... ok
+test_shipped_configuration_spends_nothing (test_units.LedgerTests.test_shipped_configuration_spends_nothing) ... ok
+test_broad_only_edits (test_units.MutationTests.test_broad_only_edits) ... ok
+test_operator_sets_are_deterministic_and_nested (test_units.MutationTests.test_operator_sets_are_deterministic_and_nested) ... ok
+test_round_trip_and_empty_patch (test_units.PatchTests.test_round_trip_and_empty_patch) ... ok
+test_strict_rejections (test_units.PatchTests.test_strict_rejections) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 10.079s
+
+OK

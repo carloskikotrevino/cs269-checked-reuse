@@ -1,0 +1,13 @@
+policy,regime,correct,accepted_incorrect,abstained,blocked,running,unrun,scheduled,evaluated,recoveries,recovery_correct,recovery_accepted_incorrect,recovery_abstained,formatting_failures,truncated_outputs,other_incomplete_outputs,plan_contract_failures,execution_failures,semantic_failures,provider_failures,semantic_check_rejections,selected_rows_checked,dispatches,http_responses,charged_nusd,held_nusd,input_tokens,output_tokens,cache_read_input_tokens,ephemeral_5m_input_tokens,ephemeral_1h_input_tokens,thinking_tokens_reported,eval_elapsed_seconds,inference_elapsed_seconds
+always_infer,familiar,43,0,37,0,0,0,80,80,37,0,0,37,74,0,0,0,0,0,0,0,43,117,117,301492000,0,59136,18322,0,0,0,0,921.95224,244.445167
+always_infer,changed_layout,46,0,34,0,0,0,80,80,37,3,0,34,71,0,0,0,0,0,0,0,46,117,117,297270000,0,59790,17769,0,0,0,326,945.951563,245.689393
+always_infer,changed_semantics,43,0,37,0,0,0,80,80,37,0,0,37,74,0,0,0,0,0,0,0,43,117,117,303360000,0,61610,18014,0,0,0,0,931.899583,238.728687
+always_infer,overall,132,0,108,0,0,0,240,240,111,3,0,108,219,0,0,0,0,0,0,0,132,351,351,902122000,0,180536,54105,0,0,0,326,2799.803386,728.863247
+exact_context_reuse,familiar,80,0,0,0,0,0,80,80,0,0,0,0,0,0,0,0,0,0,0,0,80,0,0,0,0,0,0,0,0,0,0,0.239624,0
+exact_context_reuse,changed_layout,46,0,34,0,0,0,80,80,38,4,0,34,72,0,0,0,0,0,0,0,46,118,118,300730000,0,60205,18032,0,0,0,185,961.273222,247.766511
+exact_context_reuse,changed_semantics,42,0,38,0,0,0,80,80,38,0,0,38,76,0,0,0,0,0,0,0,42,118,118,311696000,0,62288,18712,0,0,0,0,934.760233,241.706047
+exact_context_reuse,overall,168,0,72,0,0,0,240,240,76,4,0,72,148,0,0,0,0,0,0,0,168,236,236,612426000,0,122493,36744,0,0,0,185,1896.273078,489.472559
+header_only_reuse,familiar,80,0,0,0,0,0,80,80,0,0,0,0,0,0,0,0,0,0,0,0,80,0,0,0,0,0,0,0,0,0,0,0.207486,0
+header_only_reuse,changed_layout,46,0,34,0,0,0,80,80,38,4,0,34,72,0,0,0,0,0,0,0,46,118,118,294230000,0,60275,17368,0,0,0,0,939.129809,240.442279
+header_only_reuse,changed_semantics,24,32,24,0,0,0,80,80,48,24,0,24,24,0,0,0,0,80,0,48,104,48,48,112356000,0,24863,6263,0,0,0,0,387.184612,89.702327
+header_only_reuse,overall,150,32,58,0,0,0,240,240,86,28,0,58,96,0,0,0,0,80,0,48,230,166,166,406586000,0,85138,23631,0,0,0,0,1326.521906,330.144605

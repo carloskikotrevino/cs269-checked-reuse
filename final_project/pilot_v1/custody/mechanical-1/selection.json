@@ -1,0 +1,110 @@
+{
+  "config_sha256": "003e2eb99f6c044b503f92a5bfde29f02734a7f32e849001b6dd090f63d90897",
+  "deviation": "One source repository. The handoff plan asks for at least two; see PROTOCOL.md.",
+  "eligible_tasks": 31,
+  "engineering": [
+    "quixbugs__next_palindrome",
+    "quixbugs__sieve",
+    "quixbugs__lcs_length",
+    "quixbugs__bucketsort",
+    "quixbugs__to_base"
+  ],
+  "environment_sha256": "da6ad9bfaa1c8e4b58969341ac1a3539e283bde1e94b06a9f3a78b3bdaeb61f9",
+  "excluded": [
+    {
+      "reason": "no JSON case file: graph-based program with a hand-written test module",
+      "task_id": "quixbugs__breadth_first_search"
+    },
+    {
+      "reason": "no JSON case file: graph-based program with a hand-written test module",
+      "task_id": "quixbugs__depth_first_search"
+    },
+    {
+      "reason": "no JSON case file: graph-based program with a hand-written test module",
+      "task_id": "quixbugs__detect_cycle"
+    },
+    {
+      "reason": "no JSON case file: graph-based program with a hand-written test module",
+      "task_id": "quixbugs__minimum_spanning_tree"
+    },
+    {
+      "reason": "no JSON case file: graph-based program with a hand-written test module",
+      "task_id": "quixbugs__reverse_linked_list"
+    },
+    {
+      "reason": "no JSON case file: graph-based program with a hand-written test module",
+      "task_id": "quixbugs__shortest_path_length"
+    },
+    {
+      "reason": "no JSON case file: graph-based program with a hand-written test module",
+      "task_id": "quixbugs__shortest_path_lengths"
+    },
+    {
+      "reason": "no JSON case file: graph-based program with a hand-written test module",
+      "task_id": "quixbugs__shortest_paths"
+    },
+    {
+      "reason": "no JSON case file: graph-based program with a hand-written test module",
+      "task_id": "quixbugs__topological_ordering"
+    }
+  ],
+  "exclusions_input": {
+    "repository_ids": [],
+    "task_ids": []
+  },
+  "frozen_at_utc": "2026-12-10T23:17:34Z",
+  "host": {
+    "logical_cpus": 2,
+    "machine": "x86_64",
+    "python": "3.12.3",
+    "release": "6.18.44-fc-v1478",
+    "system": "Linux"
+  },
+  "protocol": "final-candidate-diagnosis-mechanical-1",
+  "public_projection_sha256": "9fa95fcc7373d619b653a7113802a6882204aaff53ab92c3ad988f331b8dcbd9",
+  "repositories": [
+    "jkoppel/QuixBugs"
+  ],
+  "reserve_untouched": [
+    "quixbugs__rpn_eval",
+    "quixbugs__longest_common_subsequence",
+    "quixbugs__find_in_sorted",
+    "quixbugs__subsequences",
+    "quixbugs__gcd",
+    "quixbugs__hanoi",
+    "quixbugs__get_factors",
+    "quixbugs__max_sublist_sum",
+    "quixbugs__find_first_in_sorted",
+    "quixbugs__wrap",
+    "quixbugs__possible_change",
+    "quixbugs__pascal",
+    "quixbugs__sqrt",
+    "quixbugs__shunting_yard",
+    "quixbugs__levenshtein",
+    "quixbugs__flatten",
+    "quixbugs__quicksort",
+    "quixbugs__is_valid_parenthesization",
+    "quixbugs__lis",
+    "quixbugs__kth",
+    "quixbugs__kheapsort",
+    "quixbugs__knapsack",
+    "quixbugs__mergesort",
+    "quixbugs__next_permutation",
+    "quixbugs__powerset",
+    "quixbugs__bitcount"
+  ],
+  "rule": "sha256('<seed>|<task_id>') ascending, repository round-robin, first maximum_tasks",
+  "sandbox": {
+    "backend": "bubblewrap",
+    "bwrap_path": "/usr/bin/bwrap",
+    "bwrap_version": "bubblewrap 0.9.0",
+    "reason": null,
+    "usable": true
+  },
+  "selection_seed": 2691210,
+  "upstream": {
+    "commit": "4257f44b0ff1181dedaedee6a447e133219fcebf",
+    "license": "MIT",
+    "url": "https://github.com/jkoppel/QuixBugs"
+  }
+}

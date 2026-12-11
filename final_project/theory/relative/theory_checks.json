@@ -1,0 +1,86 @@
+{
+  "tiny_models": 312,
+  "random_models": 50,
+  "vertex_laws_checked": 722,
+  "exact_policy_baseline_pairs": 4619,
+  "additional_direct_atom_lps": 447,
+  "contrast_example": {
+    "baseline": {
+      "recover": [
+        3
+      ],
+      "worst_utility_before_common_cost": "590/33",
+      "worst_gain_vs_baseline": "0",
+      "best_gain_vs_baseline": "0",
+      "empirical_gain_vs_baseline": "0",
+      "maximum_regret": "32"
+    },
+    "absolute": {
+      "recover": [
+        2
+      ],
+      "worst_utility_before_common_cost": "1130/33",
+      "worst_gain_vs_baseline": "-860/33",
+      "best_gain_vs_baseline": "180/11",
+      "empirical_gain_vs_baseline": "-620/561",
+      "maximum_regret": "430/11"
+    },
+    "relative": {
+      "recover": [
+        2,
+        3
+      ],
+      "worst_utility_before_common_cost": "340/11",
+      "worst_gain_vs_baseline": "430/33",
+      "best_gain_vs_baseline": "430/33",
+      "empirical_gain_vs_baseline": "430/33",
+      "maximum_regret": "626/33"
+    },
+    "regret": {
+      "recover": [
+        0,
+        2,
+        3
+      ],
+      "worst_utility_before_common_cost": "312/11",
+      "worst_gain_vs_baseline": "346/33",
+      "best_gain_vs_baseline": "86/3",
+      "empirical_gain_vs_baseline": "10082/561",
+      "maximum_regret": "194/33"
+    },
+    "nominal": {
+      "recover": [
+        0,
+        2,
+        3
+      ],
+      "worst_utility_before_common_cost": "312/11",
+      "worst_gain_vs_baseline": "346/33",
+      "best_gain_vs_baseline": "86/3",
+      "empirical_gain_vs_baseline": "10082/561",
+      "maximum_regret": "194/33"
+    }
+  },
+  "box_certificates_with_fixed_empirical_proportions": {
+    "33": {
+      "lower": -85.96839925241115,
+      "coordinate_radius": 0.301296806928438
+    },
+    "330": {
+      "lower": -38.996206157888196,
+      "coordinate_radius": 0.09527841616298649
+    },
+    "3300": {
+      "lower": -11.073441523972,
+      "coordinate_radius": 0.030129680692843802
+    },
+    "33000": {
+      "lower": 5.408029737264099,
+      "coordinate_radius": 0.00952784161629865
+    },
+    "330000": {
+      "lower": 10.61992857487553,
+      "coordinate_radius": 0.0030129680692843803
+    }
+  }
+}

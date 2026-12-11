@@ -1,0 +1,59 @@
+{
+  "model": "claude-sonnet-5-5",
+  "phase": "development_pilot",
+  "distinct_inputs": 16,
+  "distinct_roots": 8,
+  "hidden_fixtures_per_input": 8,
+  "actual_provider_requests": 16,
+  "expansion_requests": 0,
+  "procedure_errors": 9,
+  "primary_recovered": 2,
+  "live_passes": 4,
+  "cross_tab": {
+    "procedure_only_correct": 5,
+    "unrecovered": 7,
+    "recovered": 2,
+    "both_correct": 2
+  },
+  "inference_status": {
+    "invalid_output": 12,
+    "ok": 4
+  },
+  "charges_and_usage": {
+    "input_tokens": 11856,
+    "output_tokens": 5574,
+    "cache_read_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0,
+    "charged_nusd": 79452000
+  },
+  "reviewed_receipts_sha256": "8cc02e32410f758b872a6a33c15cafc0e7dac0cf1057519bdc9a276112fcd6aa",
+  "bounds_after": {
+    "authorized_nusd": 10000000000,
+    "admission_limit_nusd": 9500000000,
+    "charged_nusd": 3564422000,
+    "outstanding_nusd": 0,
+    "uncommitted_authorization_nusd": 6435578000,
+    "remaining_admission_nusd": 5935578000,
+    "attempts_used_or_possibly_dispatched": 1446,
+    "http_attempts_confirmed": 1446,
+    "attempt_limit": 1600
+  },
+  "new_spend_authorized_usd": 10,
+  "pre_dispatch": {
+    "starting_ledger_sha256": "8c6770a8461c2c9df0b1da519d28c195b9526953e25eccdf7b44d37d46cf35f6",
+    "initial_summary": {
+      "authorized_nusd": 10000000000,
+      "admission_limit_nusd": 9500000000,
+      "charged_nusd": 3484970000,
+      "outstanding_nusd": 0,
+      "uncommitted_authorization_nusd": 6515030000,
+      "remaining_admission_nusd": 6015030000,
+      "attempts_used_or_possibly_dispatched": 1430,
+      "http_attempts_confirmed": 1430,
+      "attempt_limit": 1600
+    },
+    "verified_at": "2026-12-04T14:14:02.431574+00:00",
+    "planned_reservation_total_nusd": 902072000
+  }
+}

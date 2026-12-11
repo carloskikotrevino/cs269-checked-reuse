@@ -1,0 +1,1 @@
+{"files":{"rules.json":null},"public_history":[],"task":{"base_revision":"1acd4582a99890df09d40548bcc59020b2d3b5a22524efad15857b28f6d98a3a","diagnostic_expected":6,"diagnostic_input":-3,"issue":"Return twice the absolute value of any integer.","problem_family":"double_magnitude","public_expected":4,"public_input":2,"repository_id":"toy-repo-2","task_id":"toy-07"}}

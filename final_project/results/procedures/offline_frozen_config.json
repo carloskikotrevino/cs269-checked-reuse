@@ -1,0 +1,68 @@
+{
+  "version": "v1",
+  "splits": {
+    "calibration": [
+      256,
+      3000000
+    ],
+    "development": [
+      128,
+      4000000
+    ],
+    "test": [
+      1024,
+      5000000
+    ]
+  },
+  "regimes": [
+    "decimal",
+    "currency",
+    "cents",
+    "european",
+    "refunds",
+    "us_mix",
+    "mixed",
+    "sparse_cents",
+    "sparse_key",
+    "systematic_key",
+    "missing",
+    "duplicate",
+    "duplicate_alias",
+    "paired_cents",
+    "systematic_cents",
+    "mixed_sparse"
+  ],
+  "RUN_LIVE": false,
+  "primary_utility": {
+    "correct": 100,
+    "wrong": -100,
+    "abstain": 0,
+    "per_row_operation": 0.01
+  },
+  "sensitivity_row_prices": [
+    0.001,
+    0.01,
+    0.1
+  ],
+  "max_legacy_operations": 13,
+  "max_root_restores": 1,
+  "checkers": "unchanged supplied weak and fixed-first-row/group spot checks",
+  "learned_routing": "deferred per final user scope and Kiko ownership",
+  "random_audit_curve": "separate exact sampled-row diagnostic, never a runtime routing oracle",
+  "timing": "immediate vs terminal on identical saved prefix artifacts, deterministic checks",
+  "full_control": "offline-authorized full reference recomputation, separately labelled upper control",
+  "source_sha256": {
+    "benchmark/executors.py": "e0d33bd287747853dd78b1e479330e26c269ffce5c6c5569fdd09f0d4fd5e3c3",
+    "benchmark/inputs.py": "b131fbdd2ce2a478154b422261cf46356f55dac8c8bb0d6d2d9ed6213a4b0c76",
+    "benchmark/legacy_bridge.py": "4e3d77b0ffd21f003d081e9ecc7f8508180067c61031583ba4db58a3cc8748c7",
+    "benchmark/reference.py": "0aca0a567576a040cc3644e0d97ae5178531fcb2ea3625fe1bf57de172205f20",
+    "benchmark/run_experiment.py": "374c47d3e0910ce9dde7824010ee7ddb95d21d35e8d70ba68240713b8b4926ef",
+    "benchmark/runtime_worker.py": "90191f3eb1fe01b79e86f8a1f20c2ffe248a5814098d3e22e3c7b78fd05e5428",
+    "docs/TASK_SPEC.md": "ae661043fa160dcbe04cfcc1de8e078af6efdbd8229d35516b3cd882e4acf763",
+    "integration/contracts.py": "145de873139f504e0ca9892398c59b350d34d807330d5a86955a494cae190638",
+    "integration/smoke.py": "b5578f61dc5b1f8219bc05697c4208fdcc1810cf6293ac2c9ee0a4202caee7be",
+    "integration/strands_adapter.py": "4d2efe23915a657dd1f05f6239576ddb4cd35ecb11a9b2a92f05263170df4d75",
+    "verifier_aware_preliminary_results/executable_pilot/diagnostic_workflow.py": "bb89fcf935b0a88cf73d41ef668ae6852bdd61c5216a599b5b1636ae9733e863"
+  },
+  "python": "3.13.5"
+}

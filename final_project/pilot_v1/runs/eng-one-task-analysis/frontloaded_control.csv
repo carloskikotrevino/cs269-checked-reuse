@@ -1,0 +1,2 @@
+trial_id,task_id,control_correct,control_units,control_utility,deliver_correct,solve_test_escalate_utility,informed_guided_correct,informed_guided_units,informed_guided_utility
+eng-one-task.quixbugs__next_palindrome.0,quixbugs__next_palindrome,False,8.1,-108.1,False,-108.1,False,12.25,-112.25

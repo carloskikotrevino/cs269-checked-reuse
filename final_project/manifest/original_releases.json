@@ -1,0 +1,110 @@
+[
+  {
+    "path": "original_inputs/cs269-checked-reuse-main.zip",
+    "members": "26",
+    "bytes": "46303",
+    "sha256": "49edeeed2d62b29182f5a953f83257caff90d3e88ed8a43638bc312af97380c4"
+  },
+  {
+    "path": "original_inputs/strands_deadline_handoff.zip",
+    "members": "7",
+    "bytes": "24749",
+    "sha256": "f0df30b46071a36c628807130c65673dbbfdbf0fb24ec61e97168c3b299f6d54"
+  },
+  {
+    "path": "original_inputs/ucla-cs269-main.zip",
+    "members": "243",
+    "bytes": "2590819",
+    "sha256": "99ff610ee4cf151622e3cf4080f41f69545c8a85a521b3dbfa29be704076604a"
+  },
+  {
+    "path": "original_inputs/verifier_aware_preliminary_results.zip",
+    "members": "64",
+    "bytes": "1171637",
+    "sha256": "58909010f6f93dae64210df7ef044ccd9f283e2b299e7a6dae73eee5760f40cf"
+  },
+  {
+    "path": "recovery_aware_extension.zip",
+    "members": "14",
+    "bytes": "306491",
+    "sha256": "3942ca31ff6f30ee8c629011aacd38a2318d01533d6525a1f7dea6af241d88b0"
+  },
+  {
+    "path": "recovery_aware_v3_handoff.zip",
+    "members": "154",
+    "bytes": "66174380",
+    "sha256": "66edcff38885a88baa34442e30a0e8354118f51d66334d416e87baaf53cd5c19"
+  },
+  {
+    "path": "recovery_aware_v4/handoff/recovery_aware_v4_handoff.zip",
+    "members": "112",
+    "bytes": "899674",
+    "sha256": "695f0633ee4e678495002c55eea20e77457f342abbfa9fc77b9e93b32b9502a9"
+  },
+  {
+    "path": "recovery_aware_v5/handoff/decision_relevance_handoff.zip",
+    "members": "237",
+    "bytes": "1541359",
+    "sha256": "cf83093b477fcb0b6f36f9e9d8429b7b8b8577e124d170eaffc6aa73fb01c7d9"
+  },
+  {
+    "path": "recovery_aware_v6/handoff/recovery_aware_v6.zip",
+    "members": "332",
+    "bytes": "35077725",
+    "sha256": "b01777fb234bb757a455b431c1db3fcd624cc6ede66174bdc291c5fcfa5733a1"
+  },
+  {
+    "path": "recovery_aware_v6/prior/v5_handoff.zip",
+    "members": "237",
+    "bytes": "1541359",
+    "sha256": "cf83093b477fcb0b6f36f9e9d8429b7b8b8577e124d170eaffc6aa73fb01c7d9"
+  },
+  {
+    "path": "recovery_aware_v7/handoff/baseline_relative_v7.zip",
+    "members": "493",
+    "bytes": "38182148",
+    "sha256": "db9ab2959ea50552556082b3dca75bb0e3f13ec38e4c3b80c300f2124a44124d"
+  },
+  {
+    "path": "recovery_aware_v8/handoff/verification_acquisition_v8.zip",
+    "members": "538",
+    "bytes": "38432767",
+    "sha256": "cc65ca2b2293b00c61d48b5ff8cb575bd8fbfd88a252965048e9bfe957716c5c"
+  },
+  {
+    "path": "skill_transfer_preliminary_checks.zip",
+    "members": "4",
+    "bytes": "15005",
+    "sha256": "1ff7c087b476a5d44cf827c529ad8582a16b1a221aa29310fb8d252ff6b63276"
+  },
+  {
+    "path": "sonnet_pilot_preflight.zip",
+    "members": "10",
+    "bytes": "16998",
+    "sha256": "d71d97dc114efe1565826ae615e318a2bfd38f3fe36b753c8d1fdc6091690711"
+  },
+  {
+    "path": "strands_expanded_live_handoff.zip",
+    "members": "1562",
+    "bytes": "2301583",
+    "sha256": "b42fa9cc7b0d161fd94d8d51885a1db52dd346e1af80b9490a525343d7e24dd2"
+  },
+  {
+    "path": "strands_sonnet_live_handoff.zip",
+    "members": "45",
+    "bytes": "317693",
+    "sha256": "49e0507084704bd5efd90547fd9be2f9d05d15f864cfdaab99b9a89bb41210a4"
+  },
+  {
+    "path": "verified_reuse_v2_handoff.zip",
+    "members": "3244",
+    "bytes": "7090457",
+    "sha256": "24b2f17ce039bede1703011e0ad844e2a1e14b1ca45142a508324fcfc72b234d"
+  },
+  {
+    "path": "verifier_reuse_v1_handoff.zip",
+    "members": "133",
+    "bytes": "53971363",
+    "sha256": "277a25c729cc35acd2eeb5377f5aa5e494d79435dc14aeb345d50a3bfbb99f53"
+  }
+]

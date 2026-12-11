@@ -1,0 +1,3 @@
+# Offline starter, analysis, SVG plotting, selection and package verification:
+# CPython >=3.11 and the standard library. No packages to install.
+# The original SDK evidence has a separate pinned environment under historical/strands/.

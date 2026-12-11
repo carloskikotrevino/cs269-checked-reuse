@@ -1,0 +1,14 @@
+first_arm,second_arm,stratum,first_outcome,second_outcome,draws_in_cell,all_draws_in_stratum,all_tasks_in_stratum
+blind,guided,all,correct,correct,12,20,5
+blind,guided,all,wrong,correct,3,20,5
+blind,guided,all,wrong,wrong,5,20,5
+blind,guided,initial_wrong,wrong,correct,3,8,2
+blind,guided,initial_wrong,wrong,wrong,5,8,2
+blind,restart,all,correct,correct,12,20,5
+blind,restart,all,wrong,wrong,8,20,5
+blind,restart,initial_wrong,wrong,wrong,8,8,2
+guided,restart,all,correct,correct,12,20,5
+guided,restart,all,correct,wrong,3,20,5
+guided,restart,all,wrong,wrong,5,20,5
+guided,restart,initial_wrong,correct,wrong,3,8,2
+guided,restart,initial_wrong,wrong,wrong,5,8,2
